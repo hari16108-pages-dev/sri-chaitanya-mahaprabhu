@@ -5,9 +5,9 @@ cloudflare-deployment.zip
 microsoft-store/pwabuilder-1.0.1/*.zip
 microsoft-store/web/
 
-# Raw source collections & OS metadata
-update/
-android-app/
+# Raw source collections & OS metadata (leading slash = root only, keep cloudflare-deployment/*/update/)
+/update/
+/android-app/
 *.onetoc2
 Thumbs.db
 .DS_Store
