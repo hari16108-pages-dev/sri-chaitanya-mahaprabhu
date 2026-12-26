@@ -1,0 +1,12 @@
+# Cloudflare Pages Redirects / SPA Fallback
+# Ensure static Open Graph preview images, icons, gallery images & APK parts are never rewritten
+/og-preview.jpg /og-preview.jpg 200
+/og-preview-square.jpg /og-preview-square.jpg 200
+/og-preview.png /og-preview.png 200
+/og-preview-square.png /og-preview-square.png 200
+/apk-parts/* /apk-parts/:splat 200
+/icons/* /icons/:splat 200
+/images/* /images/:splat 200
+/audio/* /audio/:splat 200
+/privacy.html /privacy.html 200
+/* /index.html 200

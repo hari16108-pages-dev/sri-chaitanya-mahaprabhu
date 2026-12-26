@@ -1,0 +1,2397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SRI CHAITANYA MAHAPRABHU | Bhakti Yoga, HARE KRISHNA MAHA MANTRA, Ekadasi &amp; Sravanam</title>
+  <meta name="description" content="Complete Gaudiya Vaishnava Devotional Portal &amp; Progressive Web App built from the SRI CHAITANYA MAHAPRABHU spiritual library: 108-Bead HARE KRISHNA MAHA MANTRA Japa Counter, 27 Ekadasi Vratas, Tulasi Arati, Vigraha Puja, Srila Prabhupada Books, Tamil &amp; English Kirtanam, and Sacred Darshan.">
+  <link rel="canonical" href="https://hari16108.pages.dev/">
+
+  <!-- Open Graph / WhatsApp / Facebook / Telegram Picture Preview Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hari16108.pages.dev/">
+  <meta property="og:site_name" content="SRI CHAITANYA MAHAPRABHU">
+  <meta property="og:title" content="SRI CHAITANYA MAHAPRABHU | HARE KRISHNA MAHA MANTRA, Ekadasi, Tulasi, Vigraha Puja &amp; Kirtanam">
+  <meta property="og:description" content="Hare Krishna! Interactive 108-Bead Japa Counter, 27 Ekadasi Guides, Tamil &amp; English Tulasi Arati, Damodara Puja, Srila Prabhupada Books, Vaishnava Bhajans &amp; Sacred Darshan.">
+
+  <!-- Primary WhatsApp & Social Sharing Picture Card (1200x630 JPEG) -->
+  <meta property="og:image" content="https://hari16108.pages.dev/og-preview.jpg">
+  <meta property="og:image:secure_url" content="https://hari16108.pages.dev/og-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sri Chaitanya Mahaprabhu Sankirtana Painting and Devotional Portal Preview">
+
+  <!-- Square Open Graph Image (WhatsApp Mobile Preferred Compact Card) -->
+  <meta property="og:image" content="https://hari16108.pages.dev/og-preview-square.jpg">
+  <meta property="og:image:secure_url" content="https://hari16108.pages.dev/og-preview-square.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Sri Chaitanya Mahaprabhu Emblem">
+
+  <!-- High-Res Logo Icon Fallback -->
+  <meta property="og:image" content="https://hari16108.pages.dev/icons/icon-512.png">
+  <meta property="og:image:secure_url" content="https://hari16108.pages.dev/icons/icon-512.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+
+  <!-- Legacy & Schema Image Hints -->
+  <link rel="image_src" href="https://hari16108.pages.dev/og-preview.jpg">
+  <meta property="og:logo" content="https://hari16108.pages.dev/icons/icon-512.png">
+
+  <!-- Twitter / X Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://hari16108.pages.dev/">
+  <meta name="twitter:title" content="SRI CHAITANYA MAHAPRABHU | Bhakti Yoga &amp; Vaishnava Portal">
+  <meta name="twitter:description" content="Hare Krishna! Interactive 108-Bead Japa Counter, 27 Ekadasi Guides, Tamil &amp; English Tulasi Arati, Vigraha Puja, Srila Prabhupada Books &amp; Kirtanam.">
+  <meta name="twitter:image" content="https://hari16108.pages.dev/og-preview.jpg">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "SRI CHAITANYA MAHAPRABHU",
+    "url": "https://hari16108.pages.dev/",
+    "image": "https://hari16108.pages.dev/og-preview.jpg",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Android, Windows, iOS, Web",
+    "description": "Gaudiya Vaishnava devotional yoga featuring HARE KRISHNA MAHA MANTRA Japa Counter, 27 Ekadasi Guides, Tulasi Arati, Vigraha Puja, Sravanam (Srila Prabhupada Books), Kirtanam & Sacred Darshan."
+  }
+  </script>
+
+  <!-- Progressive Web App (PWA) Manifest & Chrome Install Config -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#d97706">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="SRI CHAITANYA MAHAPRABHU">
+  <meta name="application-name" content="SRI CHAITANYA MAHAPRABHU">
+  <meta name="msapplication-TileColor" content="#d97706">
+  <meta name="msapplication-TileImage" content="icons/icon-144.png">
+
+  <!-- Favicons & App Icons -->
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="icons/icon-96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+
+  <!-- Google Fonts & FontAwesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Noto+Sans+Tamil:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css?v=20261226a">
+</head>
+<body class="theme-light">
+
+  <!-- Offline Network Status Alert -->
+  <div id="offline-indicator" class="hidden" role="alert" aria-live="assertive">
+    <svg class="tilak-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2.2C6.9 5.5 7 9.6 8.3 12.8c.5 1.1 1.4 1.6 2.5 1.7V4.2c-1-.7-2-1.4-3-2zm8.4 0c-1 .6-2 1.3-3 2v10.3c1.1-.1 2-.6 2.5-1.7 1.3-3.2 1.4-7.3.5-10.6zM12 14.3c-1.8 1.5-2.6 3.7-1.6 6.2.4 1 1.1 1.8 1.6 2.3.5-.5 1.2-1.3 1.6-2.3 1-2.5.2-4.7-1.6-6.2z"/></svg>
+    <span>Offline Bhakti Mode Active &bull; All Mantras, Ekadasis, Aratis &amp; Japa Counter work offline!</span>
+  </div>
+
+  <!-- Main Sticky Navigation Bar (Template Swiggy-Style Curved Tabs + Search + Actions) -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-identity" id="app-brand-identity" title="Tap for Home • Double-tap for Default English">
+        <div class="brand-crest" id="app-brand-icon">
+          <img src="icons/icon-96.png" alt="SRI CHAITANYA MAHAPRABHU" width="42" height="42">
+        </div>
+        <div class="brand-text">
+          <span class="brand-acronym" id="app-brand-title-text">SRI CHAITANYA MAHAPRABHU</span>
+          <div class="brand-sub-row">
+            <span class="brand-sub" id="app-brand-sub-text">Bhakti Yoga</span>
+            <span class="brand-disciples">SRILA PRABHUPADA &amp; His Disciples</span>
+          </div>
+        </div>
+      </a>
+      <button type="button" id="brand-customize-mini-btn" class="brand-customize-mini-btn" onclick="openAppCustomizeModal();" title="Change App Icon &amp; App Name" aria-label="Change App Icon &amp; App Name">
+        <i class="fa-solid fa-pen-to-square"></i>
+      </button>
+
+      <!-- Universal Search Box (with animated marquee, voice mic & live dropdown) -->
+      <div class="universal-search-wrapper" id="universal-search-wrapper" role="search">
+        <div class="universal-search-box" id="universal-search-box">
+          <i class="fa-solid fa-magnifying-glass universal-search-icon" aria-hidden="true"></i>
+          <div class="universal-search-field">
+            <input type="text" id="universal-search-input" class="universal-search-input" aria-label="Search HARE KRISHNA MAHA MANTRA, Ekadasi, Tulasi, Puja, Books, Bhajans" autocomplete="off" spellcheck="false">
+            <div class="universal-search-marquee" id="universal-search-marquee" aria-hidden="true">
+              <div class="universal-search-marquee-track">
+                <span class="universal-search-marquee-item">Search anything &bull; HARE KRISHNA MAHA MANTRA, 27 Ekadasis, Tulasi Arati, Vigraha Puja, Sravanam, Kirtanam, ISKCON, Bhagavad-gita, Damodarastakam, Bhajans, Darshan...</span>
+                <span class="universal-search-marquee-item">Search anything &bull; HARE KRISHNA MAHA MANTRA, 27 Ekadasis, Tulasi Arati, Vigraha Puja, Sravanam, Kirtanam, ISKCON, Bhagavad-gita, Damodarastakam, Bhajans, Darshan...</span>
+              </div>
+            </div>
+          </div>
+          <button type="button" id="universal-search-clear" class="universal-search-clear hidden" title="Clear search" aria-label="Clear search">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <button type="button" id="universal-search-mic" class="universal-search-mic" title="Voice Search (Speak to Search)" aria-label="Voice Search">
+            <i class="fa-solid fa-microphone"></i>
+          </button>
+          <kbd class="universal-search-kbd" title="Press / to search">/</kbd>
+        </div>
+        <div id="universal-search-dropdown" class="universal-search-dropdown hidden" role="listbox" aria-label="Search Results">
+          <div class="universal-search-results" id="universal-search-results"></div>
+        </div>
+      </div>
+
+      <!-- Horizontal Scrollable Navigation Tabs with Frozen Hamburger Menu & Colorful 3D Icons -->
+      <div class="nav-tabs-scroller">
+        <button type="button" class="nav-link swiggy-tab swiggy-tab-menu mobile-toggle nav-menu-frozen" id="mobile-toggle" aria-label="Toggle navigation menu" title="Explore all 7 sacred pillars">
+          <div class="tab-icon-badge badge-menu">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+          <span class="tab-text" data-i18n="Menu">Menu</span>
+        </button>
+
+        <button type="button" class="nav-scroll-arrow" id="nav-scroll-left" aria-label="Scroll navigation left" title="Scroll Tabs Left">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="nav-links swiggy-nav-tabs" id="nav-links" role="tablist">
+          <div class="nav-tab-item has-active-tab" data-nav-item="home">
+            <a href="#home" class="nav-link swiggy-tab active" data-section="home" role="tab" aria-selected="true">
+              <div class="tab-icon-badge badge-home"><img src="icons/iskcon-chennai-icon.png" alt="ISKCON Chennai Temple" class="tab-custom-img-icon"></div>
+              <span class="tab-text" data-i18n="Home">Home</span>
+            </a>
+            <button type="button" class="nav-dropdown-3d-btn drop-home" onclick="toggleNavSubpageMenu('home', this, event);" aria-label="Open Home Subpages" title="Open Home Subpages">
+              <i class="fa-solid fa-caret-down"></i>
+              <span class="nav-drop-mini-count">3</span>
+            </button>
+          </div>
+
+          <div class="nav-tab-item" data-nav-item="maha-mantra">
+            <a href="#maha-mantra" class="nav-link swiggy-tab" data-section="maha-mantra" role="tab" aria-selected="false">
+              <div class="tab-icon-badge badge-mantra badge-mantra-wide"><img src="icons/chanting-beads-icon.png" alt="Chanting Beads" class="tab-custom-img-icon"></div>
+              <span class="tab-text">1. HARE KRISHNA MAHA MANTRA</span>
+            </a>
+            <button type="button" class="nav-dropdown-3d-btn drop-mantra" onclick="toggleNavSubpageMenu('maha-mantra', this, event);" aria-label="Open HARE KRISHNA MAHA MANTRA Subpages" title="Open HARE KRISHNA MAHA MANTRA Subpages">
+              <i class="fa-solid fa-caret-down"></i>
+              <span class="nav-drop-mini-count">9</span>
+            </button>
+          </div>
+
+          <div class="nav-tab-item" data-nav-item="ekadasi">
+            <a href="#ekadasi" class="nav-link swiggy-tab" data-section="ekadasi" role="tab" aria-selected="false">
+              <div class="tab-icon-badge badge-ekadasi"><i class="fa-solid fa-moon"></i></div>
+              <span class="tab-text">2. Ekadasi</span>
+            </a>
+            <button type="button" class="nav-dropdown-3d-btn drop-ekadasi" onclick="toggleNavSubpageMenu('ekadasi', this, event);" aria-label="Open Ekadasi Subpages" title="Open Ekadasi Subpages">
+              <i class="fa-solid fa-caret-down"></i>
+              <span class="nav-drop-mini-count">6</span>
+            </button>
+          </div>
+
+          <div class="nav-tab-item" data-nav-item="tulasi-arati">
+            <a href="#tulasi-arati" class="nav-link swiggy-tab" data-section="tulasi-arati" role="tab" aria-selected="false">
+              <div class="tab-icon-badge badge-tulasi"><img src="icons/tulasi-exact-icon.png" alt="Tulasi" class="tab-custom-img-icon"></div>
+              <span class="tab-text">3. Tulasi Arati</span>
+            </a>
+            <button type="button" class="nav-dropdown-3d-btn drop-tulasi" onclick="toggleNavSubpageMenu('tulasi-arati', this, event);" aria-label="Open Tulasi Arati Subpages" title="Open Tulasi Arati Subpages">
+              <i class="fa-solid fa-caret-down"></i>
+              <span class="nav-drop-mini-count">4</span>
+            </button>
+          </div>
+
+          <div class="nav-tab-item" data-nav-item="vigraha-puja">
+            <a href="#vigraha-puja" class="nav-link swiggy-tab" data-section="vigraha-puja" role="tab" aria-selected="false">
+              <div class="tab-icon-badge badge-vigraha"><img src="icons/radha-krishna-icon.png" alt="Sri Radha Krishna" class="tab-custom-img-icon"></div>
+              <span class="tab-text">4. Vigraha Puja</span>
+            </a>
+            <button type="button" class="nav-dropdown-3d-btn drop-vigraha" onclick="toggleNavSubpageMenu('vigraha-puja', this, event);" aria-label="Open Vigraha Puja Subpages" title="Open Vigraha Puja Subpages">
+              <i class="fa-solid fa-caret-down"></i>
+              <span class="nav-drop-mini-count">6</span>
+            </button>
+          </div>
+
+          <div class="nav-tab-item" data-nav-item="sravanam">
+            <a href="#sravanam" class="nav-link swiggy-tab" data-section="sravanam" role="tab" aria-selected="false">
+              <div class="tab-icon-badge badge-sravanam"><img src="icons/bhagavad-gita-icon.png" alt="Bhagavad-gita As It Is" class="tab-custom-img-icon"></div>
+              <span class="tab-text">5. Sravanam</span>
+            </a>
+            <button type="button" class="nav-dropdown-3d-btn drop-sravanam" onclick="toggleNavSubpageMenu('sravanam', this, event);" aria-label="Open Sravanam Subpages" title="Open Sravanam Subpages">
+              <i class="fa-solid fa-caret-down"></i>
+              <span class="nav-drop-mini-count">8</span>
+            </button>
+          </div>
+
+          <div class="nav-tab-item" data-nav-item="kirtanam">
+            <a href="#kirtanam" class="nav-link swiggy-tab" data-section="kirtanam" role="tab" aria-selected="false">
+              <div class="tab-icon-badge badge-kirtanam"><img src="icons/hare-krishna-kirtan-icon.png" alt="Hare Krishna Kirtan" class="tab-custom-img-icon"></div>
+              <span class="tab-text">6. Kirtanam</span>
+            </a>
+            <button type="button" class="nav-dropdown-3d-btn drop-kirtanam" onclick="toggleNavSubpageMenu('kirtanam', this, event);" aria-label="Open Kirtanam Subpages" title="Open Kirtanam Subpages">
+              <i class="fa-solid fa-caret-down"></i>
+              <span class="nav-drop-mini-count">3</span>
+            </button>
+          </div>
+
+          <div class="nav-tab-item" data-nav-item="iskcon">
+            <a href="#iskcon" class="nav-link swiggy-tab" data-section="iskcon" role="tab" aria-selected="false">
+              <div class="tab-icon-badge badge-iskcon"><img src="icons/iskcon-vrindavan-icon.png" alt="ISKCON Vrindavan" class="tab-custom-img-icon"></div>
+              <span class="tab-text">7. ISKCON</span>
+            </a>
+            <button type="button" class="nav-dropdown-3d-btn drop-iskcon" onclick="toggleNavSubpageMenu('iskcon', this, event);" aria-label="Open ISKCON Subpages" title="Open ISKCON Subpages">
+              <i class="fa-solid fa-caret-down"></i>
+              <span class="nav-drop-mini-count">8</span>
+            </button>
+          </div>
+        </div>
+        <button type="button" class="nav-scroll-arrow" id="nav-scroll-right" aria-label="Scroll navigation right" title="Scroll Tabs Right">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- Right Action Pill Group -->
+      <div class="nav-actions-group">
+        <button type="button" class="nav-action-btn btn-lang-toggle" id="lang-toggle-btn" onclick="openLanguageDialog();" title="Interface Language (All Languages)">
+          <div class="action-icon-badge badge-lang-act"><i class="fa-solid fa-language"></i></div>
+          <span class="action-btn-text no-i18n" id="nav-lang-label">English</span>
+        </button>
+
+        <button type="button" class="nav-action-btn btn-japa-quick" onclick="navigateToSection('maha-mantra');" title="Open 108-Bead Japa Mala Counter">
+          <div class="action-icon-badge badge-japa-act"><i class="fa-solid fa-circle-dot"></i></div>
+          <span class="action-btn-text"><span id="nav-japa-badge">0</span> Rnd</span>
+        </button>
+
+        <button type="button" class="nav-action-btn btn-share-wa" onclick="shareOnWhatsApp();" title="Share Portal on WhatsApp with Picture Preview">
+          <div class="action-icon-badge badge-wa-act"><i class="fa-brands fa-whatsapp"></i></div>
+          <span class="action-btn-text">Share</span>
+        </button>
+
+        <button type="button" class="nav-action-btn btn-customize-app" id="customize-app-btn" onclick="openAppCustomizeModal();" title="Customize App Icon &amp; App Name">
+          <div class="action-icon-badge badge-customize-act"><i class="fa-solid fa-sliders"></i></div>
+          <span class="action-btn-text">Icon/Name</span>
+        </button>
+
+        <button type="button" class="nav-action-btn btn-theme-toggle" id="theme-toggle-btn" onclick="toggleTheme();" title="Switch Light / Temple Night Theme">
+          <div class="action-icon-badge badge-theme-act"><i class="fa-solid fa-moon" id="theme-toggle-icon"></i></div>
+          <span class="action-btn-text">Theme</span>
+        </button>
+
+        <button type="button" class="btn btn-install-app nav-action-btn" id="btn-install-app" onclick="if(typeof handlePwaInstallClick==='function'){handlePwaInstallClick(event);}else if(typeof showChromeInstallModal==='function'){showChromeInstallModal();}" title="Install as App in Chrome or Android">
+          <div class="action-icon-badge install-icon-badge">
+            <i class="fa-solid fa-cloud-arrow-down install-icon"></i>
+          </div>
+          <span class="install-text">
+            <span class="install-text-full">Install</span>
+            <span class="install-text-compact">App</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Top Sacred Mantra Announcement Bar -->
+  <aside class="announcement-bar" aria-label="HARE KRISHNA MAHA MANTRA Banner">
+    <div class="container announcement-content">
+      <span class="badge pulse"><svg class="tilak-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2.2C6.9 5.5 7 9.6 8.3 12.8c.5 1.1 1.4 1.6 2.5 1.7V4.2c-1-.7-2-1.4-3-2zm8.4 0c-1 .6-2 1.3-3 2v10.3c1.1-.1 2-.6 2.5-1.7 1.3-3.2 1.4-7.3.5-10.6zM12 14.3c-1.8 1.5-2.6 3.7-1.6 6.2.4 1 1.1 1.8 1.6 2.3.5-.5 1.2-1.3 1.6-2.3 1-2.5.2-4.7-1.6-6.2z"/></svg> HARE KRISHNA</span>
+      <p><strong>Hare Krishna Hare Krishna Krishna Krishna Hare Hare &bull; Hare Rama Hare Rama Rama Rama Hare Hare</strong></p>
+      <a href="#maha-mantra" onclick="navigateToSection('maha-mantra');return false;" class="announcement-link"><i class="fa-solid fa-circle-dot"></i> Start Japa Counter</a>
+      <button type="button" class="announcement-wa-btn" onclick="shareOnWhatsApp();"><i class="fa-brands fa-whatsapp"></i> Share Card</button>
+    </div>
+  </aside>
+
+  <!-- Top Sacred Darshan Photos Marquee Strip -->
+  <aside class="memories-top-marquee-bar" aria-label="Sacred Deity Darshan Strip">
+    <div class="memories-marquee-container">
+      <div class="memories-marquee-tag">
+        <span class="memories-live-dot"></span>
+        <svg class="tilak-svg" viewBox="0 0 24 24" style="color: #d97706;" aria-hidden="true"><path d="M7.8 2.2C6.9 5.5 7 9.6 8.3 12.8c.5 1.1 1.4 1.6 2.5 1.7V4.2c-1-.7-2-1.4-3-2zm8.4 0c-1 .6-2 1.3-3 2v10.3c1.1-.1 2-.6 2.5-1.7 1.3-3.2 1.4-7.3.5-10.6zM12 14.3c-1.8 1.5-2.6 3.7-1.6 6.2.4 1 1.1 1.8 1.6 2.3.5-.5 1.2-1.3 1.6-2.3 1-2.5.2-4.7-1.6-6.2z"/></svg>
+        <span class="tag-title">DAILY DARSHAN</span>
+      </div>
+      <div class="memories-marquee-track-wrapper" title="Click any sacred image to view enlarged Darshan">
+        <div class="memories-marquee-track" id="darshan-marquee-track">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+      <button type="button" class="btn btn-memories-marquee-cta" onclick="navigateToSection('iskcon'); setTimeout(function(){ document.getElementById('darshan-gallery-grid')?.scrollIntoView({behavior:'smooth', block:'start'}); }, 80);">
+        <i class="fa-solid fa-images"></i> <span>All Darshan</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 0: HOME PORTAL & 3D QUICK NAVIGATION FLIP TILES   -->
+  <!-- ========================================================= -->
+  <header class="hero-section" id="home">
+    <div class="container hero-container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-tag">
+            <img src="icons/iskcon-chennai-icon.png" alt="ISKCON Chennai Temple" class="hero-tag-temple-icon">
+            <span id="hero-tag-text">Sri Chaitanya Mahaprabhu &bull; Gaudiya Vaishnava Archive &bull; ISKCON Chennai</span>
+          </div>
+          <h1 class="hero-title">
+            <span id="hero-app-name-text">SRI CHAITANYA MAHAPRABHU</span><br>
+            <span class="hero-title-accent">Sankirtana &amp; Bhakti Yoga</span>
+          </h1>
+
+          <!-- Merged 108-Bead Japa Counter & Offline Japa Mala Player Widget (Synced with Section 1) -->
+          <div class="card-panel japa-counter-card home-japa-play-widget" id="home-japa-play-widget">
+            <div class="card-panel-head home-japa-merged-head">
+              <div class="home-japa-merged-left">
+                <button type="button" class="btn btn-primary btn-sm shadow-glow home-japa-merged-btn" onclick="navigateToSection('maha-mantra');" title="Open Full 108-Bead Japa Counter">
+                  <img src="icons/chanting-beads-icon.png" alt="Chanting Beads" class="inline-wide-beads-icon">
+                  <span data-i18n="108-Bead Japa Counter">108-Bead Japa Counter</span>
+                  <i class="fa-solid fa-arrow-right" style="font-size:0.74rem;"></i>
+                </button>
+                <span class="home-japa-merged-sub"><i class="fa-solid fa-circle-dot text-amber"></i> Offline 108-Bead Japa Mala</span>
+              </div>
+              <span class="japa-offline-pill"><i class="fa-solid fa-circle-check"></i> <span class="home-japa-live-counts">0/108 &bull; 0 Rnd</span></span>
+            </div>
+
+            <div class="japa-top-play-dock">
+              <div class="prabhupada-japa-player">
+                <div class="pj-header-row">
+                  <div class="pj-avatar-frame">
+                    <img src="images/japa-portraits/prabhupada-chanting.jpg" alt="Srila Prabhupada" class="pj-prabhupada-avatar pj-avatar-sync">
+                  </div>
+                  <div class="pj-header-info">
+                    <div class="pj-speaker-name pj-speaker-name-sync">Srila Prabhupada</div>
+                    <div class="pj-subtitle">HARE KRISHNA MAHA MANTRA &bull; Continuous Japa</div>
+                    <div class="pj-meta-row">
+                      <div class="pj-meta-left">
+                        <span class="pj-status-pill pj-status-pill-sync">Offline</span>
+                        <span class="pj-source-tag pj-source-tag-sync">Built-in Audio</span>
+                      </div>
+                      <button type="button" class="pj-3d-btn pj-online-btn pj-online-toggle-sync" onclick="togglePrabhupadaOnlineMode();" title="Switch Online/Offline streaming for all chanting tracks">&#x1F310; Online: OFF</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="pj-dropdown pj-dropdown-sync">
+                  <button type="button" class="pj-dropdown-trigger" onclick="togglePjDropdown(this, event);" aria-haspopup="listbox" aria-expanded="false">
+                    <img src="images/japa-portraits/prabhupada-chanting.jpg" alt="" class="pj-dd-thumb pj-dd-thumb-sync">
+                    <span class="pj-dd-label pj-dd-label-sync">Srila Prabhupada Solo Japa (HARE KRISHNA MAHA MANTRA)</span>
+                    <i class="fa-solid fa-chevron-down pj-dd-caret" aria-hidden="true"></i>
+                  </button>
+                  <div class="pj-dropdown-menu pj-dropdown-menu-sync hidden" role="listbox"></div>
+                  <select class="pj-select pj-track-select-sync pj-select-native-hidden" onchange="setPrabhupadaTrack(this.value);" aria-label="Choose Japa Chanting Recording">
+                  <option value="audio/prabhupada-japa-by-example.mp3">Srila Prabhupada Solo Japa (HARE KRISHNA MAHA MANTRA)</option>
+                  <option value="audio/prabhupada-group-japa.mp3">Srila Prabhupada Group Japa with Devotees</option>
+                  <option value="audio/update/japa/prabhupada-box-1.mp3">Srila Prabhupada Japa Box (Sacred Loop)</option>
+                  <option value="audio/update/japa/aindra-1.mp3">HG Aindra Prabhu Japa — Vrindavan (Track 1)</option>
+                  <option value="audio/update/japa/aindra-2.mp3">HG Aindra Prabhu Japa — Vrindavan (Track 2)</option>
+                  <option value="audio/update/japa/bhakti-vikas-1.mp3">HH Bhakti Vikas Swami Japa (Track 1)</option>
+                  <option value="audio/update/japa/bhakti-vikas-2.mp3">HH Bhakti Vikas Swami Japa (Track 2)</option>
+                  <option value="audio/update/japa/radhanath-1.mp3">HH Radhanath Swami Japa (Track 1)</option>
+                  <option value="audio/update/japa/radhanath-2.mp3">HH Radhanath Swami Japa (Track 2)</option>
+                  <option value="audio/update/japa/gopal-krishna-1.mp3">HH Gopal Krishna Goswami Japa (Track 1)</option>
+                  <option value="audio/update/japa/gopal-krishna-2.mp3">HH Gopal Krishna Goswami Japa (Track 2)</option>
+                  <option value="audio/update/japa/romapada-1.mp3">HH Romapada Swami Japa (Track 1)</option>
+                  <option value="audio/update/japa/romapada-2.mp3">HH Romapada Swami Japa (Track 2)</option>
+                  </select>
+                </div>
+
+                <div class="pj-transport-row">
+                  <button type="button" class="pj-3d-btn pj-icon-btn" onclick="prevPrabhupadaTrack();" title="Previous Japa Track" aria-label="Previous Japa Track"><i class="fa-solid fa-backward-step"></i></button>
+                  <button type="button" class="pj-play-btn pj-play-toggle-sync" onclick="togglePrabhupadaContinuous();" title="Play or Pause Continuous Japa"><i class="fa-solid fa-play"></i> <span>Play Continuous Japa</span></button>
+                  <button type="button" class="pj-3d-btn pj-icon-btn" onclick="nextPrabhupadaTrack();" title="Next Japa Track" aria-label="Next Japa Track"><i class="fa-solid fa-forward-step"></i></button>
+                  <button type="button" class="pj-3d-btn pj-icon-btn" onclick="stopPrabhupadaJapa();" title="Stop Japa Playback" aria-label="Stop Japa Playback"><i class="fa-solid fa-stop"></i></button>
+                </div>
+
+                <div class="pj-speed-progress-row">
+                  <div class="pj-speed-group" role="group" aria-label="Chanting playback speed">
+                    <button type="button" class="pj-3d-btn pj-speed-btn" onclick="setPrabhupadaSpeed(0.85, this);">0.85x</button>
+                    <button type="button" class="pj-3d-btn pj-speed-btn active" onclick="setPrabhupadaSpeed(1.0, this);">1.0x</button>
+                    <button type="button" class="pj-3d-btn pj-speed-btn" onclick="setPrabhupadaSpeed(1.15, this);">1.15x</button>
+                  </div>
+                  <input type="range" class="pj-progress-slider pj-progress-sync" min="0" max="100" step="0.1" value="0" oninput="seekPrabhupadaPercent(this.value);" aria-label="Japa playback progress">
+                  <span class="pj-time-text pj-time-sync">0:00 / --:--</span>
+                </div>
+
+                <div class="pj-volume-row">
+                  <span class="pj-vol-label">Japa Vol</span>
+                  <input type="range" class="pj-vol-slider pj-vol-sync" min="0" max="100" step="1" value="90" oninput="setPrabhupadaVolume(this.value);" aria-label="Japa volume">
+                  <span class="pj-vol-pct pj-vol-pct-sync">90%</span>
+                </div>
+
+                <div class="pj-status-line">
+                  <span class="pj-status-text-sync">Ready offline: Play Continuous Srila Prabhupada HARE KRISHNA MAHA MANTRA.</span>
+                </div>
+              </div>
+
+              <div class="japa-options-grid">
+                <div class="japa-opt-box">
+                  <label class="japa-opt-label"><i class="fa-solid fa-volume-high"></i> Tap-to-Chant Voice / Sound
+                    <select class="japa-opt-select japa-sound-mode-sync" onchange="setJapaSoundMode(this.value);">
+                      <option value="prabhupada" selected>Srila Prabhupada HARE KRISHNA MAHA MANTRA (Solo Voice)</option>
+                      <option value="prabhupada-group">Srila Prabhupada Group Japa (Temple Kirtan)</option>
+                      <option value="prabhupada-box">Srila Prabhupada Japa Box (Offline)</option>
+                      <option value="aindra">HG Aindra Prabhu Japa Voice (Offline)</option>
+                      <option value="bhakti-vikas">HH Bhakti Vikas Swami Japa Voice (Offline)</option>
+                      <option value="radhanath">HH Radhanath Swami Japa Voice (Offline)</option>
+                      <option value="gopal-krishna">HH Gopal Krishna Goswami Japa Voice (Offline)</option>
+                      <option value="romapada">HH Romapada Swami Japa Voice (Offline)</option>
+                      <option value="speech">Offline Device Voice (Speaks Mantra)</option>
+                      <option value="kartal">Kartal Bell (Synthesized)</option>
+                      <option value="wood">Tulasi Wood Bead Tick</option>
+                      <option value="gong">Temple Chime / Gong</option>
+                      <option value="silent">Silent Mode</option>
+                    </select>
+                  </label>
+                </div>
+                <div class="japa-opt-box">
+                  <label class="japa-opt-label"><i class="fa-solid fa-stopwatch"></i> Auto-Chant Pacemaker
+                    <select class="japa-opt-select japa-auto-speed-sync" onchange="setJapaAutoSpeed(this.value);">
+                      <option value="0">Manual Tap / Spacebar</option>
+                      <option value="5000">Auto &bull; Slow (5.0s / bead)</option>
+                      <option value="3500">Auto &bull; Medium (3.5s / bead)</option>
+                      <option value="2200">Auto &bull; Brisk (2.2s / bead)</option>
+                    </select>
+                  </label>
+                </div>
+              </div>
+
+              <div class="japa-toggles-strip">
+                <button type="button" class="japa-toggle-pill btn-japa-drone-sync" onclick="toggleJapaDrone();">
+                  <i class="fa-solid fa-wave-square"></i> Tanpura Drone: <span>Off</span>
+                </button>
+                <button type="button" class="japa-toggle-pill active btn-japa-vibe-sync" onclick="toggleJapaVibe();">
+                  <i class="fa-solid fa-mobile-vibrate"></i> Vibrate: <span>On</span>
+                </button>
+                <button type="button" class="japa-toggle-pill btn-japa-wakelock-sync" onclick="toggleJapaWakeLock();">
+                  <i class="fa-solid fa-sun"></i> Awake: <span>Off</span>
+                </button>
+                <button type="button" class="japa-toggle-pill active btn-japa-pancha-sync" onclick="togglePanchaBanner();">
+                  <i class="fa-solid fa-scroll"></i> Pancha-Tattva
+                </button>
+              </div>
+
+              <div class="japa-controls-row japa-top-controls-row">
+                <button type="button" class="btn btn-primary btn-sm" onclick="incrementJapaBead();" title="Chant +1 Bead right here"><i class="fa-solid fa-plus"></i> +1 Bead</button>
+                <button type="button" class="btn btn-outline btn-sm" onclick="undoJapaBead();" title="Subtract 1 bead"><i class="fa-solid fa-backward-step"></i> -1 Bead</button>
+                <button type="button" class="btn btn-outline btn-sm" onclick="completeFullRound();" title="Record 1 full 108-bead round"><i class="fa-solid fa-forward-step"></i> +1 Round</button>
+                <button type="button" class="btn btn-outline btn-sm" onclick="resetCurrentBeads();"><i class="fa-solid fa-rotate-left"></i> Reset Beads</button>
+                <button type="button" class="btn btn-outline btn-sm text-danger" onclick="resetAllJapa();"><i class="fa-solid fa-trash-can"></i> Reset Today</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-darshan-frame hero-slideshow-frame" id="hero-slideshow-frame">
+            <div class="hero-slideshow-slides" id="hero-slideshow-slides" onclick="openHeroSlideshowLightbox();">
+              <img src="images/chaitanya-mahaprabhu.jpg" alt="Sri Chaitanya Mahaprabhu Sankirtana" class="hero-darshan-img active">
+            </div>
+            <button type="button" class="hero-slide-nav prev" onclick="heroSlideStep(-1, event);" aria-label="Previous Sri Chaitanya Mahaprabhu picture"><i class="fa-solid fa-chevron-left"></i></button>
+            <button type="button" class="hero-slide-nav next" onclick="heroSlideStep(1, event);" aria-label="Next Sri Chaitanya Mahaprabhu picture"><i class="fa-solid fa-chevron-right"></i></button>
+            <div class="hero-slide-top-bar">
+              <span class="hero-slide-counter" id="hero-slide-counter">1 / 7</span>
+              <button type="button" class="hero-slide-playpause" id="hero-slide-playpause" onclick="toggleHeroSlideshow(event);" aria-label="Pause or play slideshow" title="Pause / Play Slideshow">
+                <i class="fa-solid fa-pause"></i>
+              </button>
+            </div>
+            <div class="hero-darshan-caption" onclick="openHeroSlideshowLightbox();">
+              <span class="darshan-pill" id="hero-slide-pill"><i class="fa-solid fa-sparkles"></i> Pancha-Tattva Sankirtana</span>
+              <strong id="hero-slide-title">SRI CHAITANYA MAHAPRABHU</strong>
+              <small id="hero-slide-sub">Click to enlarge &bull; Namo Maha-Vadanyaya Krishna-Prema-Pradaya Te</small>
+            </div>
+            <div class="hero-slide-dots" id="hero-slide-dots" aria-label="Slideshow indicators"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOME VAISNAVA REMINDER LIVE DOCK (Synced with 2. Ekadasi) -->
+      <div class="card-panel vr-panel-wrapper vr-home-dock" id="home-vaisnava-reminder" style="margin-top:1.75rem;">
+        <div class="vr-header-bar">
+          <div>
+            <span class="ekadasi-month"><i class="fa-solid fa-bell"></i> Vaisnava Reminder &bull; Live Gaurabda Panchanga</span>
+            <h2 style="margin-top:0.3rem;font-size:1.28rem;">Today's Vaisnava Reminder, Ekadasi &amp; Panchanga</h2>
+            <p class="vr-active-place-line" id="home-vr-active-place-line">Location: Mayapur (IN) &bull; Gaurabda Panchanga &bull; Offline</p>
+          </div>
+          <div class="vr-header-actions">
+            <button type="button" class="btn btn-primary btn-sm" onclick="autoDetectVrLocation('inline');" title="Capture your current GPS location and nearest Vedic city automatically">
+              <i class="fa-solid fa-location-crosshairs"></i> Auto GPS Location
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="openVrLocationSetupModal(false);" title="Choose from 4,044 World Cities or GPS">
+              <i class="fa-solid fa-earth-asia"></i> Change City
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="openVrStartupAlertModal(true);" title="View Today's Vaisnava Reminder Alerts">
+              <i class="fa-solid fa-bell"></i> Alerts
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="openVrExportModal();" title="Export Calendar / Events / To-Do (TXT, HTML, CSV, ICS)">
+              <i class="fa-solid fa-file-export"></i> Export
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="shareVrToday();" title="Share Today's Panchanga &amp; Events">
+              <i class="fa-solid fa-share-nodes"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div id="home-vr-next-banner" class="vr-next-ekadasi-strip"></div>
+
+        <div id="home-vr-tab-content" class="vr-tab-panel"></div>
+
+        <div class="subtab-bar vr-subtab-bar vr-color-tab-bar" role="tablist" aria-label="Home Vaisnava Reminder Tabs">
+          <button type="button" class="subtab-btn vr-home-subtab vr-color-tab vr-tab-today active" data-vr-tab="today" onclick="switchHomeVrTab('today', this);"><i class="fa-solid fa-sun"></i> TODAY</button>
+          <button type="button" class="subtab-btn vr-home-subtab vr-color-tab vr-tab-calendar" data-vr-tab="calendar" onclick="switchHomeVrTab('calendar', this);"><i class="fa-solid fa-calendar-days"></i> Calendar</button>
+          <button type="button" class="subtab-btn vr-home-subtab vr-color-tab vr-tab-todo" data-vr-tab="todo" onclick="switchHomeVrTab('todo', this);"><i class="fa-solid fa-list-check"></i> To Do</button>
+          <button type="button" class="subtab-btn vr-home-subtab vr-color-tab vr-tab-events" data-vr-tab="events" onclick="switchHomeVrTab('events', this);"><i class="fa-solid fa-star"></i> Events <span class="vr-ev-count"></span></button>
+          <button type="button" class="subtab-btn vr-home-subtab vr-color-tab vr-tab-diary" data-vr-tab="diary" onclick="switchHomeVrTab('diary', this);"><i class="fa-solid fa-book-open"></i> Diary</button>
+          <button type="button" class="subtab-btn vr-home-subtab vr-color-tab vr-tab-options" data-vr-tab="options" onclick="switchHomeVrTab('options', this);"><i class="fa-solid fa-gear"></i> Options</button>
+          <button type="button" class="subtab-btn vr-home-subtab vr-color-tab vr-tab-upcoming" data-vr-tab="upcoming" onclick="switchHomeVrTab('upcoming', this);"><i class="fa-solid fa-hourglass-half"></i> Upcoming</button>
+        </div>
+      </div>
+
+      <!-- Quick Navigation Hub: 3D Flip Tiles Linked to the 7 Sacred Sections -->
+      <div class="home-swiggy-hub quick-portal-hub" id="home-swiggy-hub">
+        <div class="home-swiggy-hub-header">
+          <div style="display:flex;align-items:center;gap:0.65rem;flex-wrap:wrap;">
+            <div class="home-swiggy-hub-badge">
+              <i class="fa-solid fa-compass"></i> 7-Pillar Spiritual Hub
+            </div>
+            <h2 class="home-swiggy-hub-title">Explore All Sacred Pillars</h2>
+          </div>
+          <p class="home-swiggy-hub-subtitle">Hover or tap any 3D tile to preview and open that sacred pillar</p>
+        </div>
+
+        <div class="quick-tiles-grid">
+          <!-- Tile 1: 1. HARE KRISHNA MAHA MANTRA -->
+          <div class="tile-flip-card tile-theme-mantra" onclick="navigateToSection('maha-mantra');">
+            <div class="tile-flip-inner">
+              <div class="tile-face tile-front">
+                <div class="tile-front-header">
+                  <div class="tile-front-icon tile-icon-beads-wide"><img src="icons/chanting-beads-icon.png" alt="Chanting Beads" class="tile-custom-img-icon"></div>
+                  <span class="tile-front-badge">1. HARE KRISHNA MAHA MANTRA</span>
+                  <span class="tile-flip-cue"><i class="fa-solid fa-rotate"></i> Flip</span>
+                </div>
+                <div class="tile-front-body">
+                  <h3 class="tile-front-title">HARE KRISHNA MAHA MANTRA &amp; Japa Mala</h3>
+                  <p class="tile-front-sub">108-bead offline counter, Srila Prabhupada chanting &amp; 10 offenses</p>
+                </div>
+              </div>
+              <div class="tile-face tile-back">
+                <div class="tile-back-top">
+                  <span class="tile-back-category"><img src="icons/chanting-beads-icon.png" alt="Chanting Beads" class="inline-wide-beads-icon"> 1. HARE KRISHNA MAHA MANTRA</span>
+                  <p class="tile-back-desc">Chant HARE KRISHNA MAHA MANTRA 16 rounds = 2,76,48,000 Vishnu names. Includes Srila Prabhupada Chanting &amp; 84+ teachings.</p>
+                </div>
+                <div class="tile-back-action"><span>Open Japa Counter</span><i class="fa-solid fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tile 2: 2.EKADASI -->
+          <div class="tile-flip-card tile-theme-ekadasi" onclick="navigateToSection('ekadasi');">
+            <div class="tile-flip-inner">
+              <div class="tile-face tile-front">
+                <div class="tile-front-header">
+                  <div class="tile-front-icon"><i class="fa-solid fa-moon"></i></div>
+                  <span class="tile-front-badge">2.EKADASI</span>
+                  <span class="tile-flip-cue"><i class="fa-solid fa-rotate"></i> Flip</span>
+                </div>
+                <div class="tile-front-body">
+                  <h3 class="tile-front-title">27 Ekadasi Vrata Guide</h3>
+                  <p class="tile-front-sub">All 26 Ekadasis + Chaturmasya, Vrat Katha &amp; restricted foods</p>
+                </div>
+              </div>
+              <div class="tile-face tile-back">
+                <div class="tile-back-top">
+                  <span class="tile-back-category"><i class="fa-solid fa-moon"></i> 2.EKADASI</span>
+                  <p class="tile-back-desc">Search Pandava Nirjala, Amalaki, Putrada, Sat-tila, Utthana &amp; breaking-fast timings.</p>
+                </div>
+                <div class="tile-back-action"><span>Browse 27 Ekadasis</span><i class="fa-solid fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tile 3: 3. Tulasi Arati -->
+          <div class="tile-flip-card tile-theme-tulasi" onclick="navigateToSection('tulasi-arati');">
+            <div class="tile-flip-inner">
+              <div class="tile-face tile-front">
+                <div class="tile-front-header">
+                  <div class="tile-front-icon tile-icon-photo"><img src="icons/tulasi-exact-icon.png" alt="Tulasi" class="tile-custom-img-icon"></div>
+                  <span class="tile-front-badge">3. TULASI ARATI</span>
+                  <span class="tile-flip-cue"><i class="fa-solid fa-rotate"></i> Flip</span>
+                </div>
+                <div class="tile-front-body">
+                  <h3 class="tile-front-title">Tulasi Arati &amp; Slokas</h3>
+                  <p class="tile-front-sub">Tulasi Maharani Darshan, Namo Namah Tulasi &amp; daily worship</p>
+                </div>
+              </div>
+              <div class="tile-face tile-back">
+                <div class="tile-back-top">
+                  <span class="tile-back-category"><img src="icons/tulasi-exact-icon.png" alt="Tulasi" class="inline-mini-icon"> 3. TULASI ARATI</span>
+                  <p class="tile-back-desc">Complete English &amp; Tamil Tulasi Devi worship steps, Tulasi Maharani Darshan pictures &amp; Skanda Purana glories.</p>
+                </div>
+                <div class="tile-back-action"><span>Perform Tulasi Arati</span><i class="fa-solid fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tile 4: 4. Vigraha Puja -->
+          <div class="tile-flip-card tile-theme-vigraha" onclick="navigateToSection('vigraha-puja');">
+            <div class="tile-flip-inner">
+              <div class="tile-face tile-front">
+                <div class="tile-front-header">
+                  <div class="tile-front-icon tile-icon-photo"><img src="icons/radha-krishna-icon.png" alt="Sri Radha Krishna" class="tile-custom-img-icon"></div>
+                  <span class="tile-front-badge">4. VIGRAHA PUJA</span>
+                  <span class="tile-flip-cue"><i class="fa-solid fa-rotate"></i> Flip</span>
+                </div>
+                <div class="tile-front-body">
+                  <h3 class="tile-front-title">Vigraha Puja &amp; Damodara</h3>
+                  <p class="tile-front-sub">Sri Radha Krishna Darshan, Naivedyam mantras &amp; Damodara Puja</p>
+                </div>
+              </div>
+              <div class="tile-face tile-back">
+                <div class="tile-back-top">
+                  <span class="tile-back-category"><img src="icons/radha-krishna-icon.png" alt="Sri Radha Krishna" class="inline-mini-icon"> 4. VIGRAHA PUJA ARATI</span>
+                  <p class="tile-back-desc">Sri Sri Radha Krishna Vigraha Puja steps, Naivedyam Pranam mantras, 8-verse Damodarastakam &amp; Temple Yatras.</p>
+                </div>
+                <div class="tile-back-action"><span>View Puja &amp; Mantras</span><i class="fa-solid fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tile 5: 5. Sravanam -->
+          <div class="tile-flip-card tile-theme-sravanam" onclick="navigateToSection('sravanam');">
+            <div class="tile-flip-inner">
+              <div class="tile-face tile-front">
+                <div class="tile-front-header">
+                  <div class="tile-front-icon tile-icon-photo"><img src="icons/bhagavad-gita-icon.png" alt="Bhagavad-gita As It Is" class="tile-custom-img-icon"></div>
+                  <span class="tile-front-badge">5. SRAVANAM</span>
+                  <span class="tile-flip-cue"><i class="fa-solid fa-rotate"></i> Flip</span>
+                </div>
+                <div class="tile-front-body">
+                  <h3 class="tile-front-title">Sravanam &amp; Prabhupada Books</h3>
+                  <p class="tile-front-sub">Bhagavad-gita (18 Ch), Srimad-Bhagavatam, CC &amp; Gita classes</p>
+                </div>
+              </div>
+              <div class="tile-face tile-back">
+                <div class="tile-back-top">
+                  <span class="tile-back-category"><img src="icons/bhagavad-gita-icon.png" alt="Bhagavad-gita As It Is" class="inline-mini-icon"> 5. SRAVANAM</span>
+                  <p class="tile-back-desc">Full catalog of Srila Prabhupada's books, Bhagavad-gita &amp; YouTube Sravanam lectures.</p>
+                </div>
+                <div class="tile-back-action"><span>Open Sacred Library</span><i class="fa-solid fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tile 6: 6. Kirtanam -->
+          <div class="tile-flip-card tile-theme-kirtanam" onclick="navigateToSection('kirtanam');">
+            <div class="tile-flip-inner">
+              <div class="tile-face tile-front">
+                <div class="tile-front-header">
+                  <div class="tile-front-icon tile-icon-photo"><img src="icons/hare-krishna-kirtan-icon.png" alt="Hare Krishna Kirtan" class="tile-custom-img-icon"></div>
+                  <span class="tile-front-badge">6. KIRTANAM</span>
+                  <span class="tile-flip-cue"><i class="fa-solid fa-rotate"></i> Flip</span>
+                </div>
+                <div class="tile-front-body">
+                  <h3 class="tile-front-title">Kirtanam &amp; Arati Bhajans</h3>
+                  <p class="tile-front-sub">Mangala, Gaura, Narasimha Arati, Madhurastakam &amp; ITG Audio</p>
+                </div>
+              </div>
+              <div class="tile-face tile-back">
+                <div class="tile-back-top">
+                  <span class="tile-back-category"><img src="icons/hare-krishna-kirtan-icon.png" alt="Hare Krishna Kirtan" class="inline-mini-icon"> 6. KIRTANAM</span>
+                  <p class="tile-back-desc">Sing Vaishnava Acharya songs, Siksastakam &amp; listen to ISKCON bhajan recordings.</p>
+                </div>
+                <div class="tile-back-action"><span>Sing Kirtanam</span><i class="fa-solid fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tile 7: 7. ISKCON -->
+          <div class="tile-flip-card tile-theme-baladev" onclick="navigateToSection('iskcon');">
+            <div class="tile-flip-inner">
+              <div class="tile-face tile-front">
+                <div class="tile-front-header">
+                  <div class="tile-front-icon tile-icon-photo"><img src="icons/iskcon-vrindavan-icon.png" alt="ISKCON Vrindavan" class="tile-custom-img-icon"></div>
+                  <span class="tile-front-badge">7. ISKCON</span>
+                  <span class="tile-flip-cue"><i class="fa-solid fa-rotate"></i> Flip</span>
+                </div>
+                <div class="tile-front-body">
+                  <h3 class="tile-front-title">ISKCON World &amp; Darshan</h3>
+                  <p class="tile-front-sub">7 Purposes, Temples, Linked Sadhana Tools, Darshan &amp; APK</p>
+                </div>
+              </div>
+              <div class="tile-face tile-back">
+                <div class="tile-back-top">
+                  <span class="tile-back-category"><img src="icons/iskcon-vrindavan-icon.png" alt="ISKCON Vrindavan" class="inline-mini-icon"> 7. ISKCON</span>
+                  <p class="tile-back-desc">Explore ISKCON's 7 Purposes, ISKCON Vrindavan, world centers, linked sadhana tools, sacred paintings &amp; APK.</p>
+                </div>
+                <div class="tile-back-action"><span>Open ISKCON Hub</span><i class="fa-solid fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tile 8: WhatsApp Share & Install App -->
+          <div class="tile-flip-card tile-theme-share" onclick="shareOnWhatsApp();">
+            <div class="tile-flip-inner">
+              <div class="tile-face tile-front">
+                <div class="tile-front-header">
+                  <div class="tile-front-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                  <span class="tile-front-badge">SHARE &amp; APP</span>
+                  <span class="tile-flip-cue"><i class="fa-solid fa-rotate"></i> Flip</span>
+                </div>
+                <div class="tile-front-body">
+                  <h3 class="tile-front-title">Share &amp; Install as App</h3>
+                  <p class="tile-front-sub">WhatsApp picture preview card, Chrome PWA &amp; Android APK</p>
+                </div>
+              </div>
+              <div class="tile-face tile-back">
+                <div class="tile-back-top">
+                  <span class="tile-back-category"><i class="fa-brands fa-whatsapp"></i> WhatsApp Ready</span>
+                  <p class="tile-back-desc">Share with devotees on WhatsApp with rich Sri Chaitanya Mahaprabhu picture preview!</p>
+                </div>
+                <div class="tile-back-action"><span>Share on WhatsApp</span><i class="fa-solid fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 1: 1. HARE KRISHNA MAHA MANTRA & INTERACTIVE 108-BEAD JAPA MALA -->
+  <!-- ========================================================= -->
+  <section class="section" id="maha-mantra">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge"><img src="icons/chanting-beads-icon.png" alt="Chanting Beads" class="inline-wide-beads-icon"> 1. HARE KRISHNA MAHA MANTRA</span>
+        <h2 class="section-title">HARE KRISHNA MAHA MANTRA &amp; Offline Japa Mala Yoga</h2>
+        <p class="section-description">
+          "Ceto-darpana-marjanam" &mdash; Cleansing the mirror of the heart through the transcendental vibration of the HARE KRISHNA MAHA MANTRA. Works 100% offline.
+        </p>
+      </div>
+
+      <nav class="section-subpages-bar" aria-label="1. HARE KRISHNA MAHA MANTRA Subpages">
+        <button type="button" class="subpage-jump-chip subpage-home-chip" onclick="navigateToSection('home');"><img src="icons/iskcon-chennai-icon.png" alt="Home" class="inline-mini-icon"> Home</button>
+        <span class="subpage-bar-label"><img src="icons/chanting-beads-icon.png" alt="Chanting Beads" class="inline-wide-beads-icon"> Subpages:</span>
+        <button type="button" class="subpage-jump-chip active" onclick="scrollToSubpage('japa-counter-panel', this);">Offline Japa Counter</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('prabhupada-chanting-showcase', this);">Srila Prabhupada Chanting</button>
+        <button type="button" class="subpage-jump-chip" onclick="openMmSubpage('tamil-guide', this);">How to Chant (Guide)</button>
+        <button type="button" class="subpage-jump-chip" onclick="openMmSubpage('siksastakam', this);">Siksastakam</button>
+        <button type="button" class="subpage-jump-chip" onclick="openMmSubpage('vedic-verses', this);">Vedic Verses (9)</button>
+        <button type="button" class="subpage-jump-chip" onclick="openMmSubpage('english-articles', this);">English Library (84+)</button>
+        <button type="button" class="subpage-jump-chip" onclick="openMmSubpage('posters', this);">Books &amp; Darshan (79)</button>
+        <button type="button" class="subpage-jump-chip" onclick="openMmSubpage('japa-box', this);">Japa Box (24) &amp; Acharyas</button>
+      </nav>
+
+      <div class="mantra-split-grid">
+        <!-- Full Offline Interactive 108-Bead Japa Mala Yoga -->
+        <div class="card-panel japa-counter-card" id="japa-counter-panel">
+          <div class="card-panel-head">
+            <h3><img src="icons/chanting-beads-icon.png" alt="Chanting Beads" class="inline-wide-beads-icon"> Offline 108-Bead Japa Mala</h3>
+            <span class="japa-offline-pill" id="japa-offline-status"><i class="fa-solid fa-circle-check"></i> 100% Offline Ready</span>
+          </div>
+
+          <!-- TOP PLAY & AUDIO CONTROLS DOCK (All Play-Related Buttons at Top of Subpage) -->
+          <div class="japa-top-play-dock" id="japa-top-play-dock">
+            <!-- Dedicated Continuous Chanting by His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada -->
+            <div class="prabhupada-japa-player" id="prabhupada-japa-player">
+              <div class="pj-header-row">
+                <div class="pj-avatar-frame">
+                  <img src="images/japa-portraits/prabhupada-chanting.jpg" alt="Srila Prabhupada" class="pj-prabhupada-avatar pj-avatar-sync">
+                </div>
+                <div class="pj-header-info">
+                  <div class="pj-speaker-name pj-speaker-name-sync">Srila Prabhupada</div>
+                  <div class="pj-subtitle">HARE KRISHNA MAHA MANTRA &bull; Continuous Japa</div>
+                  <div class="pj-meta-row">
+                    <div class="pj-meta-left">
+                      <span class="pj-status-pill pj-status-pill-sync">Offline</span>
+                      <span class="pj-source-tag pj-source-tag-sync">Built-in Audio</span>
+                    </div>
+                    <button type="button" class="pj-3d-btn pj-online-btn pj-online-toggle-sync" onclick="togglePrabhupadaOnlineMode();" title="Switch Online/Offline streaming for all chanting tracks">&#x1F310; Online: OFF</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pj-dropdown pj-dropdown-sync">
+                <button type="button" class="pj-dropdown-trigger" onclick="togglePjDropdown(this, event);" aria-haspopup="listbox" aria-expanded="false">
+                  <img src="images/japa-portraits/prabhupada-chanting.jpg" alt="" class="pj-dd-thumb pj-dd-thumb-sync">
+                  <span class="pj-dd-label pj-dd-label-sync">Srila Prabhupada Solo Japa (HARE KRISHNA MAHA MANTRA)</span>
+                  <i class="fa-solid fa-chevron-down pj-dd-caret" aria-hidden="true"></i>
+                </button>
+                <div class="pj-dropdown-menu pj-dropdown-menu-sync hidden" role="listbox"></div>
+                <select id="pj-track-select" class="pj-select pj-track-select-sync pj-select-native-hidden" onchange="setPrabhupadaTrack(this.value);" aria-label="Choose Japa Chanting Recording">
+                <option value="audio/prabhupada-japa-by-example.mp3">Srila Prabhupada Solo Japa (HARE KRISHNA MAHA MANTRA)</option>
+                <option value="audio/prabhupada-group-japa.mp3">Srila Prabhupada Group Japa with Devotees</option>
+                <option value="audio/update/japa/prabhupada-box-1.mp3">Srila Prabhupada Japa Box (Sacred Loop)</option>
+                <option value="audio/update/japa/aindra-1.mp3">HG Aindra Prabhu Japa — Vrindavan (Track 1)</option>
+                <option value="audio/update/japa/aindra-2.mp3">HG Aindra Prabhu Japa — Vrindavan (Track 2)</option>
+                <option value="audio/update/japa/bhakti-vikas-1.mp3">HH Bhakti Vikas Swami Japa (Track 1)</option>
+                <option value="audio/update/japa/bhakti-vikas-2.mp3">HH Bhakti Vikas Swami Japa (Track 2)</option>
+                <option value="audio/update/japa/radhanath-1.mp3">HH Radhanath Swami Japa (Track 1)</option>
+                <option value="audio/update/japa/radhanath-2.mp3">HH Radhanath Swami Japa (Track 2)</option>
+                <option value="audio/update/japa/gopal-krishna-1.mp3">HH Gopal Krishna Goswami Japa (Track 1)</option>
+                <option value="audio/update/japa/gopal-krishna-2.mp3">HH Gopal Krishna Goswami Japa (Track 2)</option>
+                <option value="audio/update/japa/romapada-1.mp3">HH Romapada Swami Japa (Track 1)</option>
+                <option value="audio/update/japa/romapada-2.mp3">HH Romapada Swami Japa (Track 2)</option>
+                </select>
+              </div>
+
+              <div class="pj-transport-row">
+                <button type="button" class="pj-3d-btn pj-icon-btn" onclick="prevPrabhupadaTrack();" title="Previous Japa Track" aria-label="Previous Japa Track"><i class="fa-solid fa-backward-step"></i></button>
+                <button type="button" class="pj-play-btn pj-play-toggle-sync" id="pj-play-toggle" onclick="togglePrabhupadaContinuous();" title="Play or Pause Continuous Japa"><i class="fa-solid fa-play"></i> <span>Play Continuous Japa</span></button>
+                <button type="button" class="pj-3d-btn pj-icon-btn" onclick="nextPrabhupadaTrack();" title="Next Japa Track" aria-label="Next Japa Track"><i class="fa-solid fa-forward-step"></i></button>
+                <button type="button" class="pj-3d-btn pj-icon-btn" onclick="stopPrabhupadaJapa();" title="Stop Japa Playback" aria-label="Stop Japa Playback"><i class="fa-solid fa-stop"></i></button>
+              </div>
+
+              <div class="pj-speed-progress-row">
+                <div class="pj-speed-group" role="group" aria-label="Chanting playback speed">
+                  <button type="button" class="pj-3d-btn pj-speed-btn" onclick="setPrabhupadaSpeed(0.85, this);">0.85x</button>
+                  <button type="button" class="pj-3d-btn pj-speed-btn active" onclick="setPrabhupadaSpeed(1.0, this);">1.0x</button>
+                  <button type="button" class="pj-3d-btn pj-speed-btn" onclick="setPrabhupadaSpeed(1.15, this);">1.15x</button>
+                </div>
+                <input type="range" class="pj-progress-slider pj-progress-sync" min="0" max="100" step="0.1" value="0" oninput="seekPrabhupadaPercent(this.value);" aria-label="Japa playback progress">
+                <span class="pj-time-text pj-time-sync">0:00 / --:--</span>
+              </div>
+
+              <div class="pj-volume-row">
+                <span class="pj-vol-label">Japa Vol</span>
+                <input type="range" class="pj-vol-slider pj-vol-sync" min="0" max="100" step="1" value="90" oninput="setPrabhupadaVolume(this.value);" aria-label="Japa volume">
+                <span class="pj-vol-pct pj-vol-pct-sync">90%</span>
+              </div>
+
+              <div class="pj-status-line">
+                <span id="pj-status-text" class="pj-status-text-sync">Ready offline: Play Continuous Srila Prabhupada HARE KRISHNA MAHA MANTRA.</span>
+              </div>
+              <audio id="prabhupada-japa-audio" preload="metadata" loop></audio>
+            </div>
+
+            <!-- Offline Audio, Auto-Chant, Tanpura Drone, Haptic & Wake Lock Controls -->
+            <div class="japa-options-grid">
+              <div class="japa-opt-box">
+                <label class="japa-opt-label" for="japa-sound-mode"><i class="fa-solid fa-volume-high"></i> Tap-to-Chant Voice / Sound</label>
+                <select id="japa-sound-mode" class="japa-opt-select japa-sound-mode-sync" onchange="setJapaSoundMode(this.value);">
+                  <option value="prabhupada" selected>Srila Prabhupada HARE KRISHNA MAHA MANTRA (Solo Voice)</option>
+                  <option value="prabhupada-group">Srila Prabhupada Group Japa (Temple Kirtan)</option>
+                  <option value="prabhupada-box">Srila Prabhupada Japa Box (Offline)</option>
+                  <option value="aindra">HG Aindra Prabhu Japa Voice (Offline)</option>
+                  <option value="bhakti-vikas">HH Bhakti Vikas Swami Japa Voice (Offline)</option>
+                  <option value="radhanath">HH Radhanath Swami Japa Voice (Offline)</option>
+                  <option value="gopal-krishna">HH Gopal Krishna Goswami Japa Voice (Offline)</option>
+                  <option value="romapada">HH Romapada Swami Japa Voice (Offline)</option>
+                  <option value="speech">Offline Device Voice (Speaks Mantra)</option>
+                  <option value="kartal">Kartal Bell (Synthesized)</option>
+                  <option value="wood">Tulasi Wood Bead Tick</option>
+                  <option value="gong">Temple Chime / Gong</option>
+                  <option value="silent">Silent Mode</option>
+                </select>
+              </div>
+              <div class="japa-opt-box">
+                <label class="japa-opt-label" for="japa-auto-speed"><i class="fa-solid fa-stopwatch"></i> Auto-Chant Pacemaker</label>
+                <select id="japa-auto-speed" class="japa-opt-select japa-auto-speed-sync" onchange="setJapaAutoSpeed(this.value);">
+                  <option value="0">Manual Tap / Spacebar</option>
+                  <option value="5000">Auto &bull; Slow (5.0s / bead)</option>
+                  <option value="3500">Auto &bull; Medium (3.5s / bead)</option>
+                  <option value="2200">Auto &bull; Brisk (2.2s / bead)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="japa-toggles-strip">
+              <button type="button" class="japa-toggle-pill btn-japa-drone-sync" id="btn-japa-drone" onclick="toggleJapaDrone();">
+                <i class="fa-solid fa-wave-square"></i> Tanpura Drone: <span>Off</span>
+              </button>
+              <button type="button" class="japa-toggle-pill active btn-japa-vibe-sync" id="btn-japa-vibe" onclick="toggleJapaVibe();">
+                <i class="fa-solid fa-mobile-vibrate"></i> Vibrate: <span>On</span>
+              </button>
+              <button type="button" class="japa-toggle-pill btn-japa-wakelock-sync" id="btn-japa-wakelock" onclick="toggleJapaWakeLock();">
+                <i class="fa-solid fa-sun"></i> Awake: <span>Off</span>
+              </button>
+              <button type="button" class="japa-toggle-pill active btn-japa-pancha-sync" id="btn-japa-pancha" onclick="togglePanchaBanner();">
+                <i class="fa-solid fa-scroll"></i> Pancha-Tattva
+              </button>
+            </div>
+
+            <div class="japa-controls-row japa-top-controls-row">
+              <button type="button" class="btn btn-outline btn-sm" onclick="undoJapaBead();" title="Subtract 1 bead"><i class="fa-solid fa-backward-step"></i> -1 Bead</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="completeFullRound();" title="Record 1 full 108-bead round"><i class="fa-solid fa-forward-step"></i> +1 Round</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="resetCurrentBeads();"><i class="fa-solid fa-rotate-left"></i> Reset Beads</button>
+              <button type="button" class="btn btn-outline btn-sm text-danger" onclick="resetAllJapa();"><i class="fa-solid fa-trash-can"></i> Reset Today</button>
+            </div>
+          </div>
+
+          <!-- Pancha-Tattva Invocation Reminder (Collapsible/Auto at Bead 0) -->
+          <div class="japa-panchatattva-banner" id="japa-panchatattva-banner">
+            <strong><svg class="tilak-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2.2C6.9 5.5 7 9.6 8.3 12.8c.5 1.1 1.4 1.6 2.5 1.7V4.2c-1-.7-2-1.4-3-2zm8.4 0c-1 .6-2 1.3-3 2v10.3c1.1-.1 2-.6 2.5-1.7 1.3-3.2 1.4-7.3.5-10.6zM12 14.3c-1.8 1.5-2.6 3.7-1.6 6.2.4 1 1.1 1.8 1.6 2.3.5-.5 1.2-1.3 1.6-2.3 1-2.5.2-4.7-1.6-6.2z"/></svg> Pancha-Tattva Invocation (Before Each Round)</strong>
+            <em>Sri Krishna Chaitanya Prabhu Nityananda Sri Advaita Gadadhara Srivasadi Gaura Bhakta Vrinda</em>
+          </div>
+
+          <div class="japa-mantra-display">
+            <div class="japa-sanskrit">हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे<br>हरे राम हरे राम राम राम हरे हरे</div>
+            <div class="japa-tamil">Hare Krishna Hare Krishna Krishna Krishna Hare Hare<br>Hare Rama Hare Rama Rama Rama Hare Hare</div>
+          </div>
+
+          <div class="japa-stats-row japa-stats-row-4">
+            <div class="japa-stat-box">
+              <span class="japa-stat-label">Current Bead</span>
+              <strong class="japa-stat-val" id="japa-bead-count">0</strong>
+              <small>/ 108</small>
+            </div>
+            <div class="japa-stat-box highlight">
+              <span class="japa-stat-label">Rounds Today</span>
+              <strong class="japa-stat-val" id="japa-round-count">0</strong>
+              <small id="japa-target-label">/ 16 Target</small>
+            </div>
+            <div class="japa-stat-box">
+              <span class="japa-stat-label">Lifetime Rounds</span>
+              <strong class="japa-stat-val" id="japa-lifetime-rounds">0</strong>
+              <small id="japa-streak-badge">0 Day Streak</small>
+            </div>
+            <div class="japa-stat-box">
+              <span class="japa-stat-label">Vishnu Merit</span>
+              <strong class="japa-stat-val" id="japa-vishnu-merit">0</strong>
+              <small>Equiv. Names</small>
+            </div>
+          </div>
+
+          <!-- Daily Goal Selector & Goal Bar -->
+          <div class="japa-daily-goal-box">
+            <div class="japa-daily-goal-head">
+              <span>Daily Vrata Target: <strong id="japa-goal-pct">0%</strong></span>
+              <div class="japa-target-chips" id="japa-target-chips">
+                <button type="button" class="japa-target-chip" onclick="setJapaDailyTarget(1)">1</button>
+                <button type="button" class="japa-target-chip" onclick="setJapaDailyTarget(4)">4</button>
+                <button type="button" class="japa-target-chip" onclick="setJapaDailyTarget(8)">8</button>
+                <button type="button" class="japa-target-chip active" onclick="setJapaDailyTarget(16)">16</button>
+                <button type="button" class="japa-target-chip" onclick="setJapaDailyTarget(32)">32</button>
+                <button type="button" class="japa-target-chip" onclick="setJapaDailyTarget(64)">64</button>
+                <button type="button" class="japa-target-chip" onclick="promptCustomJapaTarget()">Custom</button>
+              </div>
+            </div>
+            <div class="japa-goal-bar-wrap" title="Daily target round completion">
+              <div class="japa-goal-bar" id="japa-goal-bar" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <!-- 108-Bead Current Round Progress & Interactive Dot Mala (54 pairs / 108 visual) -->
+          <div class="japa-progress-wrap">
+            <div class="japa-progress-bar" id="japa-progress-bar" style="width: 0%;"></div>
+          </div>
+          <div class="japa-mala-dots" id="japa-mala-dots" title="108-Bead Visual Progress Ring (marks every 27 beads)"></div>
+
+          <button type="button" class="japa-tap-bead-btn" id="japa-tap-btn" onclick="incrementJapaBead();">
+            <span class="bead-pulse-ring"></span>
+            <img src="icons/chanting-beads-icon.png" alt="Chanting Beads" class="japa-tap-beads-img">
+            <strong>TAP TO CHANT (+1 BEAD)</strong>
+            <small id="japa-tap-hint">Press <kbd>Space</kbd> / Tap anywhere &bull; 100% Offline Auto-Save</small>
+          </button>
+
+          <!-- Offline 7-Day History & Local Backup -->
+          <div class="japa-history-panel">
+            <div class="japa-history-head">
+              <strong style="font-size:0.78rem;"><i class="fa-solid fa-chart-column text-amber"></i> 7-Day Offline Sadhana History (<span id="japa-lifetime-beads">0</span> total mantras)</strong>
+              <div style="display:flex;gap:0.35rem;">
+                <button type="button" class="btn btn-outline btn-sm" style="padding:0.2rem 0.55rem;font-size:0.7rem;" onclick="exportJapaHistory('txt');"><i class="fa-solid fa-download"></i> TXT</button>
+                <button type="button" class="btn btn-outline btn-sm" style="padding:0.2rem 0.55rem;font-size:0.7rem;" onclick="exportJapaHistory('json');"><i class="fa-solid fa-file-code"></i> JSON</button>
+              </div>
+            </div>
+            <div class="japa-history-bars" id="japa-history-bars"></div>
+          </div>
+        </div>
+
+        <!-- Maha Mantra Glories (English Default) -->
+        <div class="card-panel" id="mm-glories-card">
+          <div class="card-panel-head">
+            <h3><i class="fa-solid fa-sparkles text-amber"></i> Supreme Glories of the HARE KRISHNA MAHA MANTRA</h3>
+            <span class="pill-tag">ISKCON Teachings</span>
+          </div>
+
+          <div class="vishnu-calc-box">
+            <h4><i class="fa-solid fa-calculator"></i> Nama Glory Calculation (From Sacred Archive)</h4>
+            <ul class="merit-list">
+              <li><strong>1,000 Names of Lord Vishnu</strong> = 1 Name of Lord Rama</li>
+              <li><strong>3 Names of Lord Rama</strong> = 1 Name of Lord Krishna</li>
+              <li>In the Maha Mantra: <strong>4 Krishna Names</strong> (12 Rama eq.) + <strong>4 Rama Names</strong> = <strong>16 Rama Names</strong></li>
+              <li><strong>1 Hare Krishna Maha Mantra</strong> = <strong>16,000 Names of Lord Vishnu</strong></li>
+              <li><strong>1 Mala (108 Beads)</strong> = <strong>1,728,000 Names of Lord Vishnu</strong></li>
+              <li class="highlight-li"><strong>16 Rounds of Japa</strong> = <strong>27,648,000 Vishnu Names Chanted Daily!</strong></li>
+            </ul>
+            <p class="tamil-quote">
+              "Just as small animals flee when a lion roars, all sinful reactions immediately flee from one who chants the Holy Names of the Lord, even in helplessness or without full concentration." &mdash; <em>The Holy Name is the purifier of all sins!</em>
+            </p>
+          </div>
+
+          <div class="accordion-stack">
+            <details class="info-accordion" open>
+              <summary><i class="fa-solid fa-triangle-exclamation"></i> 10 Offenses to Avoid While Chanting Japa (Dasaparadha)</summary>
+              <ol class="compact-ol">
+                <li>Blaspheming devotees who have dedicated their lives to propagating the Holy Name.</li>
+                <li>Considering demigods like Lord Shiva or Brahma equal to or independent of Lord Vishnu.</li>
+                <li>Disobeying the orders of the spiritual master (Guru).</li>
+                <li>Blaspheming the Vedic scriptures or literatures in pursuance of the Vedic version.</li>
+                <li>Considering the glories of chanting Hare Krishna to be imagination.</li>
+                <li>Giving mundane interpretations to the Holy Name of the Lord.</li>
+                <li>Committing sinful activities on the strength of the Holy Name.</li>
+                <li>Considering the chanting of Hare Krishna equal to auspicious pious karma-kanda rituals.</li>
+                <li>Instructing a faithless person about the glories of the Holy Name.</li>
+                <li>Not having complete faith in chanting and maintaining material attachments even after hearing so many instructions; also inattention while chanting.</li>
+              </ol>
+            </details>
+
+            <details class="info-accordion">
+              <summary><i class="fa-solid fa-flask"></i> Maha Mantra Japa Yoga &mdash; Completely Scientific Process</summary>
+              <p style="font-size:0.86rem;color:var(--text-muted);margin-top:0.45rem;">
+                When multiple senses are engaged together in one spiritual object, the mind automatically focuses. The <strong>tongue</strong> vibrates the Holy Name, the <strong>ears</strong> hear the transcendental sound, the <strong>hands</strong> touch the Tulasi beads, the <strong>eyes</strong> behold the Deity form of the Lord, and the <strong>nose</strong> smells flowers and incense &mdash; all five senses become harmoniously absorbed in Krishna!
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sacred Srila Prabhupada Chanting Darshan & Icons Showcase -->
+      <div class="card-panel sacred-showcase-panel" id="prabhupada-chanting-showcase" style="margin-top:1.5rem;">
+        <div class="card-panel-head">
+          <div style="display:flex;align-items:center;gap:0.7rem;flex-wrap:wrap;">
+            <img src="icons/prabhupada-chanting-icon.png" alt="Srila Prabhupada Chanting Icon" class="showcase-header-icon">
+            <div>
+              <h3 style="margin:0;">His Divine Grace Srila Prabhupada &mdash; Chanting HARE KRISHNA MAHA MANTRA</h3>
+              <p style="font-size:0.82rem;color:var(--text-muted);margin:0.15rem 0 0 0;">&ldquo;Always chant Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare.&rdquo; &mdash; Tap any picture to enlarge Darshan</p>
+            </div>
+          </div>
+          <div class="showcase-icon-pills">
+            <button type="button" class="showcase-icon-chip" onclick="openLightbox('icons/prabhupada-chanting-icon.png', 'Srila Prabhupada Chanting Icon', 'Chanting on Tulasi Japa Beads');" title="View Srila Prabhupada Chanting Icon">
+              <img src="icons/prabhupada-chanting-icon.png" alt="Chanting Icon"> <span>Chanting Icon</span>
+            </button>
+            <button type="button" class="showcase-icon-chip" onclick="openLightbox('icons/prabhupada-vyasasana-icon.png', 'Srila Prabhupada Vyasasana Icon', 'Founder-Acharya of ISKCON');" title="View Srila Prabhupada Vyasasana Icon">
+              <img src="icons/prabhupada-vyasasana-icon.png" alt="Vyasasana Icon"> <span>Vyasasana Icon</span>
+            </button>
+          </div>
+        </div>
+        <div class="darshan-grid" style="margin-top:0.85rem;">
+          <div class="darshan-card" onclick="openLightbox('images/srila-prabhupada-chanting.jpg', 'Srila Prabhupada Chanting Japa Mala', 'His Divine Grace A.C. Bhaktivedanta Swami Prabhupada chanting Hare Krishna Maha Mantra on his beads')">
+            <img src="images/srila-prabhupada-chanting.jpg" alt="Srila Prabhupada Chanting Japa" loading="lazy">
+            <div class="darshan-card-body"><strong>Srila Prabhupada Chanting Japa</strong><small>Meditating on the Holy Name with Tulasi Beads</small></div>
+          </div>
+          <div class="darshan-card" onclick="openLightbox('images/srila-prabhupada-japa-walk.jpg', 'Srila Prabhupada with Japa Bead Bag', 'Holding the sacred Japa Mala bag while distributing Krishna Consciousness worldwide')">
+            <img src="images/srila-prabhupada-japa-walk.jpg" alt="Srila Prabhupada Holding Japa Bead Bag" loading="lazy">
+            <div class="darshan-card-body"><strong>Srila Prabhupada &amp; Bead Bag</strong><small>Chanting Hare Krishna in every step</small></div>
+          </div>
+          <div class="darshan-card" onclick="openLightbox('images/srila-prabhupada-vyasasana.jpg', 'Srila Prabhupada on Vyasasana', 'Founder-Acharya of ISKCON in golden radiance')">
+            <img src="images/srila-prabhupada-vyasasana.jpg" alt="Srila Prabhupada Vyasasana" loading="lazy">
+            <div class="darshan-card-body"><strong>Srila Prabhupada Vyasasana</strong><small>Jagad-Guru &amp; Founder-Acharya of ISKCON</small></div>
+          </div>
+          <div class="darshan-card" onclick="openLightbox('images/maha-mantra/prabhupada-morning-walk.jpg', 'Srila Prabhupada Morning Walk', 'Morning Japa & transcendental discussions with disciples')">
+            <img src="images/maha-mantra/prabhupada-morning-walk.jpg" alt="Srila Prabhupada Morning Walk" loading="lazy">
+            <div class="darshan-card-body"><strong>Morning Walk &amp; Hari-Nama</strong><small>Instructing disciples in pure devotional service</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full 1.MAHA MANTRA Archive Sub-Tabs -->
+      <div class="mm-archive-wrapper" style="margin-top:2rem;">
+        <div class="subtab-bar" role="tablist" aria-label="1. Maha Mantra Archive Tabs">
+          <button type="button" class="subtab-btn mm-subtab active" data-mm-tab="tamil-guide" onclick="switchMahaMantraTab('tamil-guide', this);"><i class="fa-solid fa-hands-praying"></i> How to Chant &amp; Videos</button>
+          <button type="button" class="subtab-btn mm-subtab" data-mm-tab="siksastakam" onclick="switchMahaMantraTab('siksastakam', this);"><i class="fa-solid fa-scroll"></i> Siksastakam (8 Verses)</button>
+          <button type="button" class="subtab-btn mm-subtab" data-mm-tab="vedic-verses" onclick="switchMahaMantraTab('vedic-verses', this);"><i class="fa-solid fa-book-bible"></i> Vedic Quotes (9 Verses)</button>
+          <button type="button" class="subtab-btn mm-subtab" data-mm-tab="english-articles" onclick="switchMahaMantraTab('english-articles', this);"><i class="fa-solid fa-newspaper"></i> English Library (<span id="mm-articles-tab-count">84</span> Pages)</button>
+          <button type="button" class="subtab-btn mm-subtab" data-mm-tab="posters" onclick="switchMahaMantraTab('posters', this);"><i class="fa-solid fa-images"></i> Books, Comic &amp; Darshans (79)</button>
+          <button type="button" class="subtab-btn mm-subtab" data-mm-tab="japa-box" onclick="switchMahaMantraTab('japa-box', this);"><i class="fa-solid fa-music"></i> Japa Box (24) &amp; Acharyas</button>
+        </div>
+
+        <!-- Panel 1: How to Chant + Without Mala + Mantra Explanation + Links -->
+        <div id="mm-panel-tamil-guide" class="mm-panel card-panel">
+          <div class="two-col-grid">
+            <div>
+              <h3><i class="fa-solid fa-circle-info text-amber"></i> Maha Mantra &mdash; Foundational Guide</h3>
+              <ul class="compact-ul" style="margin-bottom:1rem;">
+                <li><strong>Meaning of Mantra:</strong> &lsquo;Man&rsquo; means the mind and &lsquo;Tra&rsquo; means that which delivers &mdash; the <em>Maha Mantra</em> is the supreme spiritual vibration that frees the mind from all material anxieties.</li>
+                <li><strong>Kali-santarana Upanishad:</strong> This 16-word mantra can be chanted by anyone regardless of caste, creed, language, or circumstance, at any time and in any place.</li>
+                <li><strong>Tulasi / Neem Japa Mala (108 Beads):</strong> Hold the mala between the thumb and middle finger of the right hand (avoiding the index finger). Recite the Pancha-Tattva mantra and begin from the bead next to the Krishna (head) bead. Upon finishing 108 beads, turn the mala around without crossing the head bead.</li>
+                <li><strong>Best Time &amp; Vow:</strong> Early morning <em>Brahma Muhurta</em> is ideal. Initiated devotees chant 16 rounds daily; beginners may start with 1, 2, 4, or 8 rounds and gradually increase. Keep the mala clean inside a bead bag.</li>
+              </ul>
+              <h4><i class="fa-solid fa-video text-amber"></i> Japa Chanting Video &amp; Audio Links</h4>
+              <div id="mm-tamil-links" class="bhajan-links-grid" style="margin-top:0.5rem;"></div>
+            </div>
+            <div>
+              <h3><i class="fa-solid fa-hand-sparkles text-amber"></i> How to Chant &amp; Finger-Count Posters</h3>
+              <div class="mm-poster-pair">
+                <figure class="mm-poster-card" onclick="openLightbox('images/maha-mantra/tamil-howto-chant.jpg', 'How to Chant Hare Krishna Maha Mantra', 'Step-by-step Japa meditation guide')">
+                  <img src="images/maha-mantra/tamil-howto-chant.jpg" alt="How to Chant Hare Krishna Guide" loading="lazy">
+                  <figcaption><strong>How to Chant (7 Steps)</strong><br><small>Click to enlarge &amp; read full guide</small></figcaption>
+                </figure>
+                <figure class="mm-poster-card" onclick="openLightbox('images/maha-mantra/tamil-no-mala.jpg', 'How to Chant Without Tulasi Mala', '4 fingers x 3 = 12 counts x 9 times = 108 beads (1 Mala)')">
+                  <img src="images/maha-mantra/tamil-no-mala.jpg" alt="How to Chant Without Tulasi Mala" loading="lazy">
+                  <figcaption><strong>Without Mala (12 x 9 = 108)</strong><br><small>Click to enlarge finger-joint chart</small></figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Complete 8-Verse Siksastakam -->
+        <div id="mm-panel-siksastakam" class="mm-panel card-panel hidden">
+          <h3><i class="fa-solid fa-scroll text-amber"></i> Sri Sri Siksastakam (8 Verses &mdash; Srila Prabhupada English Translation)</h3>
+          <p id="mm-siksastaka-english-intro" style="font-size:0.86rem;color:var(--text-muted);margin-top:0.45rem;"></p>
+          <div id="mm-siksastakam-grid" class="cards-grid-2" style="margin-top:1rem;"></div>
+        </div>
+
+        <!-- Panel 3: Scriptural References -->
+        <div id="mm-panel-vedic-verses" class="mm-panel card-panel hidden">
+          <h3><i class="fa-solid fa-book-open text-amber"></i> Glories of Hari-Nama in Vedic Scriptures (9 Key Verses)</h3>
+          <div id="mm-tamil-verses-grid" class="cards-grid-3" style="margin-top:1rem;"></div>
+        </div>
+
+        <!-- Panel 4: Complete Untruncated English Library + Media Links from MAHA MANTRA.one -->
+        <div id="mm-panel-english-articles" class="mm-panel card-panel hidden">
+          <div class="filter-bar-card" style="margin-bottom:1rem;">
+            <div class="search-input-wrap">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="mm-article-search" placeholder="Search all 84 pages from MAHA MANTRA.one (e.g., Women, 16 rounds, Ajamila, Dhruva, George Harrison, sleep, Vedanta)...">
+            </div>
+            <div class="filter-chips" id="mm-article-cat-filters">
+              <button type="button" class="filter-chip active" data-cat="all" id="mm-cat-all-btn">All (84)</button>
+              <button type="button" class="filter-chip" data-cat="15 Pillars">15 Pillars</button>
+              <button type="button" class="filter-chip" data-cat="Japa Q&A & Practical Tips">Japa Q&amp;A &amp; Practical Tips</button>
+              <button type="button" class="filter-chip" data-cat="Philosophy & Glories">Philosophy &amp; Glories</button>
+              <button type="button" class="filter-chip" data-cat="Pastimes, Media & Stories">Pastimes, Media &amp; Stories</button>
+            </div>
+          </div>
+          <div id="mm-articles-grid" class="cards-grid-3"></div>
+          <div style="margin-top:1.5rem;">
+            <h4 class="mm-subsection-title"><i class="fa-solid fa-headphones text-amber"></i> MAHA MANTRA.one Audio, Video &amp; Official Portals</h4>
+            <div id="mm-english-media-links" class="bhajan-links-grid" style="margin-top:0.65rem;"></div>
+          </div>
+        </div>
+
+        <!-- Panel 5: Full Illustrated Books, Comic Story, 19 Altar Darshans & 22 Quote Banners -->
+        <div id="mm-panel-posters" class="mm-panel card-panel hidden">
+          <h3><i class="fa-solid fa-book-open-reader text-amber"></i> Interactive Booklets &amp; Illustrated Story from 1.MAHA MANTRA</h3>
+          <div class="book-launcher-grid" style="margin-top:0.9rem;">
+            <div class="book-launcher-card" onclick="openBookViewer('formidable', 0);">
+              <img src="images/maha-mantra/formidable-foe/page-01.jpg" alt="The Formidable Foe Book Cover" loading="lazy">
+              <div class="book-launcher-body">
+                <span class="ekadasi-month">24-Spread Booklet</span>
+                <h4>The Formidable Foe</h4>
+                <p>Complete scanned booklet by <strong>Sri Srimad Gour Govinda Swami Maharaja</strong> (Gopal Jiu Publications).</p>
+                <span class="btn btn-primary btn-sm"><i class="fa-solid fa-book-open"></i> Open 24-Page Reader</span>
+              </div>
+            </div>
+            <div class="book-launcher-card" onclick="openBookViewer('magic', 0);">
+              <img src="images/maha-mantra/magic-chant/page-01.jpg" alt="The Magic Chant Comic Story Cover" loading="lazy">
+              <div class="book-launcher-body">
+                <span class="ekadasi-month">14-Page Comic Story</span>
+                <h4>The Magic Chant</h4>
+                <p>Complete illustrated instructive story from <strong>ISKCON Desire Tree</strong> embedded in MAHA MANTRA.one.</p>
+                <span class="btn btn-primary btn-sm"><i class="fa-solid fa-book-open"></i> Read 14-Page Comic</span>
+              </div>
+            </div>
+          </div>
+
+          <h4 class="mm-subsection-title" style="margin-top:1.75rem;"><i class="fa-solid fa-gopuram text-amber"></i> Sri Sri Radha Govindji &amp; Gaura-Nitai Shringar Darshans (19 Photos)</h4>
+          <div id="mm-darshan-grid" class="darshan-grid" style="margin-top:0.75rem;"></div>
+
+          <h4 class="mm-subsection-title" style="margin-top:1.75rem;"><i class="fa-solid fa-images text-amber"></i> CHANT4CHANGE, Tamil Guides &amp; HareKrishnaJapa Banners (24 Cards)</h4>
+          <div id="mm-banners-grid" class="darshan-grid" style="margin-top:0.75rem;"></div>
+        </div>
+
+        <!-- Panel 6: 24 Hare Krishna Japa Box Melodies + 6 Acharya Japa Voices -->
+        <div id="mm-panel-japa-box" class="mm-panel card-panel hidden"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 2: 2.EKADASI ENCYCLOPEDIA & FASTING GUIDE         -->
+  <!-- ========================================================= -->
+  <section class="section section-alt" id="ekadasi">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge"><i class="fa-solid fa-moon"></i> 2.EKADASI</span>
+        <h2 class="section-title">Sri Ekadasi Mahatmya &amp; Fasting Guide (27 Files)</h2>
+        <p class="section-description">
+          Every sacred Ekadasi from the <code>2.EKADASI</code> archive &mdash; glories narrated by Lord Sri Krishna &amp; Srila Vyasadeva, fasting summaries, Chaturmasya, and restricted foods.
+        </p>
+      </div>
+
+      <nav class="section-subpages-bar" aria-label="2. Ekadasi Subpages">
+        <button type="button" class="subpage-jump-chip subpage-home-chip" onclick="navigateToSection('home');"><img src="icons/iskcon-chennai-icon.png" alt="Home" class="inline-mini-icon"> <span data-i18n="Home">Home</span></button>
+        <span class="subpage-bar-label"><i class="fa-solid fa-moon"></i> Subpages:</span>
+        <button type="button" class="subpage-jump-chip active" onclick="scrollToSubpage('ekadasi-grid', this);">27 Ekadasi Vratas</button>
+        <button type="button" class="subpage-jump-chip" onclick="openVrSubpage('today', this);"><i class="fa-solid fa-calendar-day"></i> Vaisnava Reminder (Today)</button>
+        <button type="button" class="subpage-jump-chip" onclick="openVrSubpage('calendar', this);"><i class="fa-solid fa-calendar-days"></i> Calendar</button>
+        <button type="button" class="subpage-jump-chip" onclick="openVrSubpage('todo', this);"><i class="fa-solid fa-list-check"></i> To Do</button>
+        <button type="button" class="subpage-jump-chip" onclick="openVrSubpage('events', this);"><i class="fa-solid fa-star"></i> Events</button>
+        <button type="button" class="subpage-jump-chip" onclick="openVrSubpage('diary', this);"><i class="fa-solid fa-book"></i> Diary</button>
+        <button type="button" class="subpage-jump-chip" onclick="openVrSubpage('options', this);"><i class="fa-solid fa-sliders"></i> Cities &amp; Options (4,044)</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('ekadasi-summary-panel', this);">Summary.one &amp; Story</button>
+        <button type="button" class="subpage-jump-chip" onclick="openEkadasiSummaryModal();">Read Full Summary.one</button>
+        <button type="button" class="subpage-jump-chip subpage-share-chip" onclick="shareEkadasiPortal();"><i class="fa-solid fa-share-nodes"></i> <span data-i18n="Share">Share</span></button>
+      </nav>
+
+      <!-- Ekadasi Filter Bar -->
+      <div class="filter-bar-card">
+        <div class="search-input-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="ekadasi-search" placeholder="Search Ekadasi by name, month, or description (e.g., Nirjala, Amalaki, Putrada, Utpanna)...">
+        </div>
+        <div class="filter-chips" id="ekadasi-paksha-filters">
+          <button type="button" class="filter-chip active" data-filter="all">All (27)</button>
+          <button type="button" class="filter-chip" data-filter="Shukla">Shukla Paksha (Waxing)</button>
+          <button type="button" class="filter-chip" data-filter="Krishna">Krishna Paksha (Waning)</button>
+          <button type="button" class="filter-chip" data-filter="Tamil">Summary &amp; Science</button>
+          <button type="button" class="filter-chip chip-share-social" onclick="shareEkadasiPortal();"><i class="fa-solid fa-share-nodes"></i> Share All</button>
+        </div>
+      </div>
+
+      <div id="ekadasi-grid" class="cards-grid-3">
+        <!-- Populated dynamically by app.js -->
+      </div>
+
+      <!-- Complete Vaisnava Reminder Module (Extracted from Vaisnava Reminder Folder) -->
+      <div class="card-panel vr-panel-wrapper" id="vaisnava-reminder-panel" style="margin-top:2rem;">
+        <div class="vr-header-bar">
+          <div>
+            <span class="ekadasi-month"><i class="fa-solid fa-bell"></i> Vaisnava Reminder &bull; Full Panchanga &amp; Calendar</span>
+            <h3 style="margin-top:0.35rem;">Vaisnava Reminder (Today, Calendar, To Do, 300+ Events, Diary &amp; 4,044 Cities)</h3>
+            <p class="vr-active-place-line" id="vr-active-place-line">Location: Mayapur (IN) &bull; Gaurabda Panchanga &bull; Offline</p>
+          </div>
+          <div class="vr-header-actions">
+            <button type="button" class="btn btn-primary btn-sm" onclick="autoDetectVrLocation('inline');" title="Capture GPS Location Automatically"><i class="fa-solid fa-location-crosshairs"></i> Auto GPS</button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="openVrLocationSetupModal(false);" title="Choose Place"><i class="fa-solid fa-earth-asia"></i> Cities</button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="openVrStartupAlertModal(true);"><i class="fa-solid fa-bell"></i> Alerts</button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="openVrExportModal();"><i class="fa-solid fa-file-export"></i> Export</button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="playVrSound('ekadasi');"><i class="fa-solid fa-volume-high"></i> Chime</button>
+            <button type="button" class="btn btn-primary btn-sm" onclick="shareVrToday();"><i class="fa-solid fa-share-nodes"></i> Share Panchanga</button>
+          </div>
+        </div>
+
+        <div id="ek-vr-next-banner" class="vr-next-ekadasi-strip"></div>
+
+        <div id="vr-tab-today" class="vr-tab-panel"></div>
+        <div id="vr-tab-upcoming" class="vr-tab-panel hidden"></div>
+        <div id="vr-tab-calendar" class="vr-tab-panel hidden"></div>
+        <div id="vr-tab-todo" class="vr-tab-panel hidden"></div>
+        <div id="vr-tab-events" class="vr-tab-panel hidden"></div>
+        <div id="vr-tab-diary" class="vr-tab-panel hidden"></div>
+        <div id="vr-tab-options" class="vr-tab-panel hidden"></div>
+
+        <div class="subtab-bar vr-subtab-bar vr-color-tab-bar" role="tablist" aria-label="Vaisnava Reminder Tabs">
+          <button type="button" class="subtab-btn vr-subtab vr-color-tab vr-tab-today active" data-vr-tab="today" onclick="switchVrTab('today', this);"><i class="fa-solid fa-sun"></i> TODAY</button>
+          <button type="button" class="subtab-btn vr-subtab vr-color-tab vr-tab-calendar" data-vr-tab="calendar" onclick="switchVrTab('calendar', this);"><i class="fa-solid fa-calendar-days"></i> Calendar</button>
+          <button type="button" class="subtab-btn vr-subtab vr-color-tab vr-tab-todo" data-vr-tab="todo" onclick="switchVrTab('todo', this);"><i class="fa-solid fa-list-check"></i> To Do</button>
+          <button type="button" class="subtab-btn vr-subtab vr-color-tab vr-tab-events" data-vr-tab="events" onclick="switchVrTab('events', this);"><i class="fa-solid fa-star"></i> Events <span class="vr-ev-count"></span></button>
+          <button type="button" class="subtab-btn vr-subtab vr-color-tab vr-tab-diary" data-vr-tab="diary" onclick="switchVrTab('diary', this);"><i class="fa-solid fa-book-open"></i> Diary</button>
+          <button type="button" class="subtab-btn vr-subtab vr-color-tab vr-tab-options" data-vr-tab="options" onclick="switchVrTab('options', this);"><i class="fa-solid fa-gear"></i> Options</button>
+          <button type="button" class="subtab-btn vr-subtab vr-color-tab vr-tab-upcoming" data-vr-tab="upcoming" onclick="switchVrTab('upcoming', this);"><i class="fa-solid fa-hourglass-half"></i> Upcoming</button>
+        </div>
+      </div>
+
+      <!-- Complete Summary.one Archive Panel (Science, Story of Mura, Ulcer Diet, Chaturmasya) -->
+      <div class="card-panel" style="margin-top:1.5rem;" id="ekadasi-summary-panel">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;">
+          <div>
+            <h3><i class="fa-solid fa-scroll text-amber"></i> Complete Ekadasi Summary, Science, Special Foods &amp; Chaturmasya (<code>Summary.one</code>)</h3>
+            <p style="font-size:0.86rem;color:var(--text-muted);margin-top:0.25rem;">Includes Ekadasi Devi &amp; Demon Mura origin story, scientific lunar fasting cycle, ulcer/acidity diet, and all 4 Chaturmasya months.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+            <button type="button" class="btn btn-primary btn-sm" onclick="openEkadasiSummaryModal();"><i class="fa-solid fa-book-open"></i> Read Full Summary.one</button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="shareEkadasiSummary();"><i class="fa-solid fa-share-nodes"></i> Share Summary</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ekadasi Restricted Foods & Observance Guide -->
+      <div class="ekadasi-rules-grid">
+        <div class="card-panel rule-card-avoid">
+          <div class="card-panel-head">
+            <h3><i class="fa-solid fa-ban"></i> Foods Restricted on Ekadasi (From Ekadasi Mahatmya)</h3>
+            <button type="button" class="btn btn-outline btn-sm" onclick="shareEkadasiRuleCard('avoid');"><i class="fa-solid fa-share-nodes"></i> Share</button>
+          </div>
+          <ul class="compact-ul">
+            <li><strong>All Grains &amp; Flours:</strong> Rice, wheat, millet, barley, farina, dalia, pasta, corn, and all flours made from grains or beans (rice flour, besan/chickpea flour, urad dal flour).</li>
+            <li><strong>All Beans &amp; Pulses:</strong> Toor, moong, urad, chana, rajma, peas, and soy.</li>
+            <li><strong>Restricted Vegetables:</strong> Karele (bitter gourd), loki (bottle gourd), parmal, toroi, kunli, drumsticks, okra (lady fingers), banana flower.</li>
+            <li><strong>Leafy Vegetables:</strong> Spinach, salads, cabbages, parsley, curry leaves, neem leaves, and sesame seeds.</li>
+            <li><strong>Grain Oils:</strong> Corn oil, mustard oil, sesame oil, and snacks fried in them.</li>
+          </ul>
+        </div>
+        <div class="card-panel rule-card-allow">
+          <div class="card-panel-head">
+            <h3><i class="fa-solid fa-leaf"></i> Permitted Ekadasi Prasadam &amp; Observance</h3>
+            <button type="button" class="btn btn-outline btn-sm" onclick="shareEkadasiRuleCard('allow');"><i class="fa-solid fa-share-nodes"></i> Share</button>
+          </div>
+          <ul class="compact-ul">
+            <li><strong>Permitted Foods:</strong> Fresh fruits, milk &amp; dairy (paneer, curd, ghee), potatoes, sweet potatoes, tapioca/sabudana, peanuts, dry fruits, rock salt (sendha namak), black pepper, cumin &amp; ginger.</li>
+            <li><strong>Spiritual Focus:</strong> Increase Hare Krishna Maha Mantra Japa rounds, read Bhagavad-gita &amp; Srimad-Bhagavatam, and avoid sleeping during daytime.</li>
+            <li><strong>Chaturmasya:</strong> Four auspicious monsoon months (Asadha to Kartika) emphasized in <code>Summary.one</code>.</li>
+          </ul>
+          <div class="resource-btn-row">
+            <a href="https://www.drikpanchang.com/vaishnava/vaishnava-ekadashi-list.html" target="_blank" rel="noopener" class="btn btn-outline btn-sm"><i class="fa-solid fa-calendar-days"></i> DrikPanchang Ekadasi Timings</a>
+            <a href="https://www.purebhakti.com/resources/vaisnava-calendar-mainmenu-71.html" target="_blank" rel="noopener" class="btn btn-outline btn-sm"><i class="fa-solid fa-clock"></i> Vaishnava Calendar &amp; Parana</a>
+            <button type="button" class="btn btn-primary btn-sm" onclick="shareEkadasiPortal();"><i class="fa-solid fa-share-nodes"></i> Share All Social</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 3: 3. TULASI ARATI                                -->
+  <!-- ========================================================= -->
+  <section class="section" id="tulasi-arati">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge"><img src="icons/tulasi-exact-icon.png" alt="Tulasi" class="inline-mini-icon"> 3. Tulasi Arati</span>
+        <h2 class="section-title">Sri Tulasi Arati &amp; Worship Guide</h2>
+        <p class="section-description">
+          "Tulasi is auspicious in all respects" &mdash; Sacred Tulasi Devi slokas, meanings, and daily Arati procedure from Skanda Purana.
+        </p>
+      </div>
+
+      <nav class="section-subpages-bar" aria-label="3. Tulasi Arati Subpages">
+        <button type="button" class="subpage-jump-chip subpage-home-chip" onclick="navigateToSection('home');"><img src="icons/iskcon-chennai-icon.png" alt="Home" class="inline-mini-icon"> Home</button>
+        <span class="subpage-bar-label"><img src="icons/tulasi-exact-icon.png" alt="Tulasi" class="inline-mini-icon"> Subpages:</span>
+        <button type="button" class="subpage-jump-chip active" onclick="scrollToSubpage('tulasi-arati', this);">Arati Song &amp; Pranam</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('tulasi-maharani-gallery', this);">Tulasi Maharani Pictures &amp; Icons</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('tulasi-extras-panel', this);">Rukmini Prayers &amp; 12-Part Tilak</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('tulasi-links-grid', this);">LMS Charts &amp; Guides</button>
+      </nav>
+
+      <div class="two-col-grid">
+        <div class="card-panel">
+          <h3><i class="fa-solid fa-music text-amber"></i> Sri Tulasi Arati Song (Lyrics &amp; Meaning)</h3>
+          <div class="sloka-block">
+            <p class="sloka-verse">
+              <strong>namo namah tulasi krsna-preyasi namo namah</strong><br>
+              <strong>radha-krsna-seva pabo ei abhilasi</strong><br>
+              <em>&ldquo;O Tulasi, beloved of Krishna, I bow before you again and again. My desire is to obtain the service of Sri Sri Radha-Krishna.&rdquo;</em>
+            </p>
+            <p class="sloka-verse">
+              <strong>ye tomara sarana loy, tara vancha purna hoy</strong><br>
+              <strong>krpa kori&rsquo; koro tare vrndavana-vasi</strong><br>
+              <em>&ldquo;Whoever takes shelter of you has all his desires fulfilled. Bestowing your mercy on him, you make him a resident of Vrindavana.&rdquo;</em>
+            </p>
+            <p class="sloka-verse">
+              <strong>mor ei abhilasa, vilasa-kunje dio vasa</strong><br>
+              <strong>nayane heribo sada yugala-rupa-rasi</strong><br>
+              <em>&ldquo;My desire is that you will also give me a residence in the pleasure groves of Sri Vrindavana-dhama. Thus, within my vision I will always behold the beautiful pastimes of Radha and Krishna.&rdquo;</em>
+            </p>
+            <p class="sloka-verse">
+              <strong>ei nivedana dharo, sakhir anugata koro</strong><br>
+              <strong>seva-adhikara diye koro nija dasi</strong><br>
+              <em>&ldquo;I beg you to make me a follower of the cowherd damsels of Vraja. Please give me the privilege of devotional service and make me your own maidservant.&rdquo;</em>
+            </p>
+            <p class="sloka-verse">
+              <strong>dina krsna-dase koy, ei yena mora hoy</strong><br>
+              <strong>sri-radha-govinda-preme sada yena bhasi</strong><br>
+              <em>&ldquo;This very fallen and lowly servant of Krishna prays, &lsquo;May I always swim in the love of Sri Radha and Govinda.&rsquo;&rdquo;</em>
+            </p>
+          </div>
+          <div class="pranam-highlight">
+            <strong>Tulasi Pranam Mantra:</strong><br>
+            vrndayai tulasi-devyai priyayai kesavasya ca | vishnu-bhakti-prade devi satyavatyai namo namah ||<br>
+            <small>I offer my repeated obeisances unto Vrinda, Srimati Tulasi Devi, who is very dear to Lord Kesava. O goddess, you bestow devotional service to Lord Krishna and possess the highest truth.</small>
+          </div>
+        </div>
+
+        <div class="card-panel">
+          <h3><i class="fa-solid fa-list-check text-amber"></i> Tulasi Arati Procedure (Step-by-Step Checklist)</h3>
+          <div class="checklist-box" id="tulasi-checklist">
+            <label class="check-step"><input type="checkbox"> <span><strong>1. Prepare Arati Tray:</strong> Acamana cup, bell, three incense sticks, a single-wick ghee lamp, and fresh flowers on a small plate. (Conch, cloth, and five-wick lamp are optional &mdash; a single ghee lamp is sufficient.)</span></label>
+            <label class="check-step"><input type="checkbox"> <span><strong>2. Inviting Tulasi Devi:</strong> When bringing Tulasi Maharani indoors for worship, chant the mantra <em>&ldquo;vrndayai tulasi-devyai...&rdquo;</em> three times.</span></label>
+            <label class="check-step"><input type="checkbox"> <span><strong>3. Offering Arati:</strong> Perform acamana first, light three incense sticks and offer them in clockwise circles, then place them in the holder. Next offer the ghee lamp and flowers clockwise in circular motions.</span></label>
+            <label class="check-step"><input type="checkbox"> <span><strong>4. Singing Tulasi Arati:</strong> While offering the Arati, sing <em>&ldquo;namo namah tulasi krsna-preyasi...&rdquo;</em> with heartfelt devotion.</span></label>
+            <label class="check-step"><input type="checkbox"> <span><strong>5. Parikrama &amp; Watering:</strong> After the song, circumambulate Tulasi Devi clockwise and offer three drops of water while chanting <em>&ldquo;yani kani ca papani...&rdquo;</em>.</span></label>
+            <label class="check-step"><input type="checkbox"> <span><strong>6. Maha Mantra Kirtana:</strong> Conclude the worship by chanting the Hare Krishna Maha Mantra congregationally several times.</span></label>
+          </div>
+          <div class="mini-darshan-pair">
+            <img src="images/tulasi-maharani-devi.jpg" alt="Srimati Tulasi Maharani (Vrinda Devi)" onclick="openLightbox('images/tulasi-maharani-devi.jpg', 'Srimati Tulasi Maharani (Vrinda Devi)', 'Beloved of Lord Krishna — Bestower of Sri Radha-Govinda Prema')">
+            <img src="images/tulasi-maharani-vrindavan.jpg" alt="Sacred Tulasi Vrindavan Mancha" onclick="openLightbox('images/tulasi-maharani-vrindavan.jpg', 'Sacred Tulasi Maharani Vrindavan Mancha', 'Worshipped daily with ghee lamp, incense, flowers &amp; parikrama')">
+          </div>
+        </div>
+      </div>
+
+      <!-- Sacred Tulasi Maharani Pictures & Icons Gallery -->
+      <div class="card-panel sacred-showcase-panel" id="tulasi-maharani-gallery" style="margin-top:1.5rem;">
+        <div class="card-panel-head">
+          <div style="display:flex;align-items:center;gap:0.7rem;flex-wrap:wrap;">
+            <img src="icons/tulasi-maharani-icon.png" alt="Tulasi Maharani Icon" class="showcase-header-icon">
+            <div>
+              <h3 style="margin:0;">Srimati Tulasi Maharani &mdash; Sacred Pictures &amp; Icons</h3>
+              <p style="font-size:0.82rem;color:var(--text-muted);margin:0.15rem 0 0 0;">Vrindayai Tulasi-Devyai Priyayai Kesavasya Ca &bull; Tap any Tulasi Maharani picture or icon to enlarge</p>
+            </div>
+          </div>
+          <div class="showcase-icon-pills">
+            <button type="button" class="showcase-icon-chip" onclick="openLightbox('icons/tulasi-exact-icon.png', 'Exact Tulasi Plant Icon', 'Sacred Tulasi Leaves & Manjari Blossoms');" title="View Exact Tulasi Icon">
+              <img src="icons/tulasi-exact-icon.png" alt="Exact Tulasi Icon"> <span>Exact Tulasi Icon</span>
+            </button>
+            <button type="button" class="showcase-icon-chip" onclick="openLightbox('icons/tulasi-maharani-icon.png', 'Srimati Tulasi Maharani Icon', 'Vrinda Devi — Queen of Vrindavan');" title="View Tulasi Maharani Icon">
+              <img src="icons/tulasi-maharani-icon.png" alt="Tulasi Devi Icon"> <span>Tulasi Devi Icon</span>
+            </button>
+            <button type="button" class="showcase-icon-chip" onclick="openLightbox('icons/tulasi-plant-icon.png', 'Sacred Tulasi Mancha Icon', 'Tulasi Vrindavan Mancha');" title="View Tulasi Mancha Icon">
+              <img src="icons/tulasi-plant-icon.png" alt="Tulasi Plant Icon"> <span>Tulasi Mancha Icon</span>
+            </button>
+          </div>
+        </div>
+        <div class="darshan-grid" style="margin-top:0.85rem;">
+          <div class="darshan-card" onclick="openLightbox('images/tulasi-exact-plant.jpg', 'Sacred Tulasi Plant &amp; Manjari Blossoms', 'Ocimum tenuiflorum — Sacred Tulasi leaves and flowering manjaris offered to Lord Krishna')">
+            <img src="images/tulasi-exact-plant.jpg" alt="Exact Tulasi Plant with Manjari" loading="lazy">
+            <div class="darshan-card-body"><strong>Sacred Tulasi &amp; Manjari</strong><small>Fresh Green Leaves &amp; Sacred Blossoms</small></div>
+          </div>
+          <div class="darshan-card" onclick="openLightbox('images/tulasi-maharani-devi.jpg', 'Srimati Tulasi Maharani (Vrinda Devi)', 'Adorned with fresh lotus & flower garlands, granting service to Sri Sri Radha-Krishna')">
+            <img src="images/tulasi-maharani-devi.jpg" alt="Srimati Tulasi Maharani Devi" loading="lazy">
+            <div class="darshan-card-body"><strong>Srimati Tulasi Maharani</strong><small>Vrinda Devi &bull; Beloved of Sri Krishna</small></div>
+          </div>
+          <div class="darshan-card" onclick="openLightbox('images/tulasi-maharani-vrindavan.jpg', 'Sacred Tulasi Vrindavan Mancha', 'Traditional decorated Tulasi-mancha with sacred kolam and ghee arati lamp')">
+            <img src="images/tulasi-maharani-vrindavan.jpg" alt="Tulasi Vrindavan Mancha" loading="lazy">
+            <div class="darshan-card-body"><strong>Tulasi Vrindavan Mancha</strong><small>Daily Arati, Parikrama &amp; Flower Offering</small></div>
+          </div>
+          <div class="darshan-card" onclick="openLightbox('images/tulasi-maharani-arati-lamp.jpg', 'Tulasi Devi Ghee Lamp Arati', 'Evening Sandhya Arati lamp offered before sacred Tulasi Maharani')">
+            <img src="images/tulasi-maharani-arati-lamp.jpg" alt="Tulasi Ghee Lamp Arati" loading="lazy">
+            <div class="darshan-card-body"><strong>Tulasi Ghee Lamp Arati</strong><small>Auspicious in all respects &mdash; Skanda Purana</small></div>
+          </div>
+          <div class="darshan-card" onclick="openLightbox('images/tulasi-maharani-diya.jpg', 'Sacred Tulasi Leaves &amp; Arati Diya', 'Offering ghee lamp and pure devotion to Srimati Tulasi Devi')">
+            <img src="images/tulasi-maharani-diya.jpg" alt="Sacred Tulasi Leaves with Diya" loading="lazy">
+            <div class="darshan-card-body"><strong>Tulasi Leaves &amp; Diya</strong><small>Every Bhoga offering carries a Tulasi leaf</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Extracted Extras from 3.துளசி ஆரத்தி\ISKCON Tamil GITA.one -->
+      <div id="tulasi-extras-panel" class="card-panel" style="margin-top:1.5rem;">
+        <h3><i class="fa-solid fa-hands-praying text-amber"></i> Mother Rukmini Prayers (SB 10.52), 12-Part Tilak, Bhoga &amp; LMS Archive (<code>ISKCON Tamil GITA.one</code>)</h3>
+        <div id="tulasi-extras-grid" class="cards-grid-2" style="margin-top:0.9rem;"></div>
+        <h4 class="mm-subsection-title" style="margin-top:1.1rem;"><i class="fa-solid fa-link text-amber"></i> Direct LMS Links &amp; Charts from Tulasi Yoga</h4>
+        <div id="tulasi-links-grid" class="bhajan-links-grid" style="margin-top:0.65rem;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 4: 4. VIGRAHA PUJA & DAMODARA                     -->
+  <!-- ========================================================= -->
+  <section class="section section-alt" id="vigraha-puja">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge"><img src="icons/radha-krishna-icon.png" alt="Sri Radha Krishna" class="inline-mini-icon"> 4. Vigraha Puja Arati</span>
+        <h2 class="section-title">Vigraha Puja, Naivedyam Mantras &amp; Damodara Puja</h2>
+        <p class="section-description">
+          Complete daily home Deity worship guide, Bhoga offering mantras, 8-verse Sri Damodarastakam, Nava Tirupathi &amp; ISKCON Temple Festivals.
+        </p>
+      </div>
+
+      <!-- Sri Sri Radha Krishna Vigraha Puja Arati Darshan Showcase -->
+      <div class="card-panel sacred-showcase-panel" id="vigraha-radha-krishna-showcase" style="margin-bottom:1.25rem;">
+        <div class="card-panel-head">
+          <div style="display:flex;align-items:center;gap:0.7rem;flex-wrap:wrap;">
+            <img src="icons/radha-krishna-icon.png" alt="Sri Radha Krishna Icon" class="showcase-header-icon">
+            <div>
+              <h3 style="margin:0;">Sri Sri Radha Krishna &mdash; Vigraha Puja &amp; Arati Darshan</h3>
+              <p style="font-size:0.82rem;color:var(--text-muted);margin:0.15rem 0 0 0;">Meditate on the transcendental Vigraha forms of Sri Sri Radha Krishna while offering Arati &amp; Naivedyam</p>
+            </div>
+          </div>
+        </div>
+        <div class="cards-grid-3" style="margin-top:0.75rem;">
+          <div class="darshan-card" onclick="openLightbox('images/radha-krishna-vigraha.jpg', 'Sri Sri Radha Krishna Rasabihari', 'ISKCON Chennai Carved Teakwood Altar Vigraha Darshan')">
+            <img src="images/radha-krishna-vigraha.jpg" alt="Sri Sri Radha Krishna Vigraha" loading="lazy">
+            <div class="darshan-card-body"><strong>Sri Sri Radha Krishna</strong><small>Vigraha Puja &amp; Arati Darshan</small></div>
+          </div>
+          <div class="darshan-card" onclick="openLightbox('images/radha-krishna-classic.jpg', 'Sri Sri Radha Krishna Flute Darshan', 'Classical devotional painting for altar meditation')">
+            <img src="images/radha-krishna-classic.jpg" alt="Sri Sri Radha Krishna Painting" loading="lazy">
+            <div class="darshan-card-body"><strong>Divine Yugala-Kishora</strong><small>Sri Radha &amp; Vamsi-dhara Krishna</small></div>
+          </div>
+          <div class="darshan-card" onclick="openLightbox('images/radha-madhava-mayapur.jpg', 'Sri Sri Radha Madhava &amp; Ashta Sakhis', 'ISKCON Sri Mayapur Chandrodaya Mandir')">
+            <img src="images/radha-madhava-mayapur.jpg" alt="Sri Sri Radha Madhava Mayapur" loading="lazy">
+            <div class="darshan-card-body"><strong>Sri Sri Radha Madhava</strong><small>Sri Mayapur Dhama Altar</small></div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="section-subpages-bar" aria-label="4. Vigraha Puja Overview">
+        <button type="button" class="subpage-jump-chip subpage-home-chip" onclick="navigateToSection('home');"><img src="icons/iskcon-chennai-icon.png" alt="Home" class="inline-mini-icon"> Home</button>
+        <span class="subpage-bar-label"><img src="icons/radha-krishna-icon.png" alt="Sri Radha Krishna" class="inline-mini-icon"> 5 Subpages Below:</span>
+        <span style="font-size:0.75rem;color:var(--text-muted);font-weight:600;">Naivedyam &bull; Daily Deity Worship &bull; Damodara Puja &bull; Temples &amp; Nava Tirupathi &bull; Events &amp; Festivals</span>
+      </nav>
+
+      <!-- Sub-tabs inside Vigraha Puja -->
+      <div class="subtab-bar" role="tablist">
+        <button type="button" class="subtab-btn active" onclick="switchVigrahaTab('naivedyam', this);"><i class="fa-solid fa-bowl-rice"></i> Naivedyam Mantras</button>
+        <button type="button" class="subtab-btn" onclick="switchVigrahaTab('daily-puja', this);"><i class="fa-solid fa-bell"></i> Daily Deity Worship</button>
+        <button type="button" class="subtab-btn" onclick="switchVigrahaTab('damodara', this);"><i class="fa-solid fa-fire-flame-curved"></i> Damodara Puja &amp; Astakam</button>
+        <button type="button" class="subtab-btn" onclick="switchVigrahaTab('temples', this);"><i class="fa-solid fa-gopuram"></i> Temples &amp; Nava Tirupathi</button>
+        <button type="button" class="subtab-btn" onclick="switchVigrahaTab('events', this);"><i class="fa-solid fa-calendar-days"></i> Events, Festivals &amp; Lotus Feet</button>
+        <button type="button" class="subtab-btn" onclick="switchVigrahaTab('stotrams', this);"><i class="fa-solid fa-hands-praying"></i> Stotrams, Kavachas &amp; Prayers (29)</button>
+        <button type="button" class="subtab-btn" onclick="switchVigrahaTab('darshan-studio', this);"><i class="fa-solid fa-wand-magic-sparkles"></i> Interactive Altar Darshan Studio</button>
+      </div>
+
+      <!-- Panel A: Naivedyam Mantras -->
+      <div id="vigraha-naivedyam" class="vigraha-panel active">
+        <div class="cards-grid-2">
+          <div class="card-panel">
+            <h4>1. Srila Prabhupada Pranam Mantra</h4>
+            <p class="mantra-sanskrit">nama om vishnu-padaya krishna-preshthaya bhu-tale<br>srimate bhaktivedanta-svamin iti namine<br>namas te sarasvate deve gaura-vani-pracarine<br>nirvishesha-shunyavadi-pashcatya-desha-tarine</p>
+            <p class="mantra-meaning">I offer my respectful obeisances unto His Divine Grace A.C. Bhaktivedanta Swami Prabhupada, who is very dear to Lord Krishna on this earth, having taken shelter at His lotus feet, preaching Lord Chaitanya's message and delivering the Western countries from impersonalism and voidism.</p>
+          </div>
+          <div class="card-panel">
+            <h4>2. Sri Gauranga Pranam Mantra</h4>
+            <p class="mantra-sanskrit">namo maha-vadanyaya krishna-prema-pradaya te<br>krishnaya krishna-chaitanya-namne gaura-tvishe namah</p>
+            <p class="mantra-meaning">O most munificent incarnation! You are Krishna Himself appearing as Sri Krishna Chaitanya Mahaprabhu. You have assumed the golden color of Srimati Radharani, and You are widely distributing pure love of Krishna.</p>
+          </div>
+          <div class="card-panel">
+            <h4>3. Sri Krishna Pranam Mantra</h4>
+            <p class="mantra-sanskrit">namo brahmanya-devaya go-brahmana-hitaya ca<br>jagad-dhitaya krishnaya govindaya namo namah</p>
+            <p class="mantra-meaning">I offer my repeated obeisances unto Lord Krishna, who is the worshipable Deity for all brahmanical men, the well-wisher of cows and brahmanas, and the benefactor of the whole world. I offer my obeisances to Sri Govinda.</p>
+          </div>
+          <div class="card-panel">
+            <h4>4 &amp; 5. Sri Pancha-Tattva &amp; Hare Krishna Maha Mantra</h4>
+            <p class="mantra-sanskrit">jaya sri-krishna-chaitanya prabhu-nityananda<br>sri-advaita gadadhara srivasadi-gaura-bhakta-vrinda<br><br>Hare Krishna Hare Krishna Krishna Krishna Hare Hare<br>Hare Rama Hare Rama Rama Rama Hare Hare</p>
+            <p class="mantra-meaning">After placing pure vegetarian bhoga (without onion or garlic, and garnished with a Tulasi leaf) before the Lord, chant each mantra 3 times with devotion.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel B: Daily Deity Worship -->
+      <div id="vigraha-daily-puja" class="vigraha-panel hidden">
+        <div class="card-panel">
+          <h3><i class="fa-solid fa-sun text-amber"></i> Complete Daily Home Deity Worship (Beginner's Guide)</h3>
+          <div class="steps-timeline">
+            <div class="step-card"><span>01</span><div><strong>Morning Awakening:</strong> Bathe early in the morning, offer obeisances &amp; acamana, recite Guru Pranam, turn on the altar lights, ring the bell gently, and awaken Sri Krishna.</div></div>
+            <div class="step-card"><span>02</span><div><strong>Deity / Picture Cleaning:</strong> Take a little water from the acamana cup and gently wipe and clean the Deities or sacred altar pictures with a separate dedicated cloth.</div></div>
+            <div class="step-card"><span>03</span><div><strong>Arati Items &amp; Offering:</strong> Prepare 3 incense sticks, a 1-wick ghee lamp, and fresh flowers. Ringing the bell with your left hand, wave each item clockwise 7 times in full circles while singing Maha Mantra kirtana with family.</div></div>
+            <div class="step-card"><span>04</span><div><strong>Bhoga / Naivedyam Offering:</strong> Place a Tulasi leaf on pure vegetarian food (no onion/garlic) and water in the Lord's dedicated plate and tumbler, sprinkle acamana water, and chant the Naivedyam Pranam mantras 3 times.</div></div>
+            <div class="step-card"><span>05</span><div><strong>Prasadam &amp; Evening Rest:</strong> Wait 5&ndash;10 minutes (chanting 1 round of Japa), ring the bell, and honor the Mahaprasadam. At night remove old flowers, beg forgiveness for unintentional offenses, and invite the Lord to take rest.</div></div>
+          </div>
+          <div class="resource-btn-row" style="margin-top:1rem;">
+            <a href="https://www.youtube.com/watch?v=fOvA4lnQ1Xc" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fa-brands fa-youtube"></i> Pranam Mantras Video Guide</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel C: Damodara Puja & Sri Damodarastakam -->
+      <div id="vigraha-damodara" class="vigraha-panel hidden">
+        <div class="card-panel">
+          <div class="damodara-banner">
+            <div>
+              <h3><i class="fa-solid fa-fire text-amber"></i> Kartika Damodara Puja &amp; Sri Sri Damodarastakam (8 Verses)</h3>
+              <p>Ghee Lamp Arati Pattern: <strong>4 circles at lotus feet</strong> &bull; <strong>2 circles at belly</strong> &bull; <strong>3 circles at lotus face</strong> &bull; <strong>7 circles around the whole transcendental form</strong>. Observing Kartika Damodara vrata even once yields the merit of observing other vows 100 times.</p>
+            </div>
+          </div>
+          <div id="damodarastakam-list" class="cards-grid-2" style="margin-top:1rem;">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel D: Temples & Nava Tirupathi -->
+      <div id="vigraha-temples" class="vigraha-panel hidden">
+        <div id="vigraha-temples-cards" class="cards-grid-3"></div>
+      </div>
+
+      <!-- Panel E: Vaishnava Events, Festivals, Lotus Feet & Chennai Schedule -->
+      <div id="vigraha-events" class="vigraha-panel hidden">
+        <div id="vigraha-events-cards" class="cards-grid-2"></div>
+      </div>
+
+      <!-- Panel F: Complete Stotrams, Kavachas, Sahasranamas & Daily Prayers from update/ -->
+      <div id="vigraha-stotrams" class="vigraha-panel hidden"></div>
+
+      <!-- Panel G: Interactive Temple Altar Shringar & Darshan Studio (dressup_2.3) -->
+      <div id="vigraha-darshan-studio" class="vigraha-panel hidden"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 5: 5. SRAVANAM - BOOKS & LECTURES                 -->
+  <!-- ========================================================= -->
+  <section class="section" id="sravanam">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge"><img src="icons/bhagavad-gita-icon.png" alt="Bhagavad-gita As It Is" class="inline-mini-icon"> 5. Sravanam</span>
+        <h2 class="section-title">Sravanam: Srila Prabhupada Books &amp; Gita Lectures</h2>
+        <p class="section-description">
+          Complete spiritual reading catalog matching the <code>5. Sravanam</code> library &mdash; Bhagavad-gita As It Is (18 Chapters), Srimad-Bhagavatam, Sri Caitanya-caritamrta, and ISKCON Gita classes.
+        </p>
+      </div>
+
+      <nav class="section-subpages-bar" aria-label="5. Sravanam Subpages">
+        <button type="button" class="subpage-jump-chip subpage-home-chip" onclick="navigateToSection('home');"><img src="icons/iskcon-chennai-icon.png" alt="Home" class="inline-mini-icon"> Home</button>
+        <span class="subpage-bar-label"><img src="icons/bhagavad-gita-icon.png" alt="Bhagavad-gita As It Is" class="inline-mini-icon"> Subpages:</span>
+        <button type="button" class="subpage-jump-chip active" onclick="scrollToSubpage('books-grid', this);">Sacred Works Filter</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('radheshyam-das', this);"><i class="fa-solid fa-graduation-cap inline-mini-icon text-amber"></i> H.G. Radheshyam Das</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('gita-daily', this);"><img src="icons/bhagavad-gita-icon.png" alt="Gita" class="inline-mini-icon"> GitaDaily (gitadaily.com)</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('spiritual-scientist', this);"><i class="fa-solid fa-brain inline-mini-icon text-amber"></i> The Spiritual Scientist</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('tamil-cantos', this);">Bhagavatam &amp; Classes (6)</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('jagat-sakshi', this);">Jagat Sakshi Videos (85)</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('prabhupada-nectar', this);">Prabhupada Nectar</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('books-index', this);">104 Book Chapters</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('gita-108', this);">108 Gita Slokas Audio</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('iskcon-faq', this);">42 ISKCON FAQs &amp; Essays</button>
+        <button type="button" class="subpage-jump-chip" onclick="openSrSubpage('audio-library', this);">Bhakti Shastri &amp; Audio Books</button>
+      </nav>
+
+      <div class="filter-bar-card">
+        <div class="search-input-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="books-search" placeholder="Search books, cantos, chapters, or classes (e.g., Gita, Bhagavatam, Caitanya, Isopanisad)...">
+        </div>
+        <div class="filter-chips" id="books-cat-filters">
+          <button type="button" class="filter-chip active" data-cat="all">All Works</button>
+          <button type="button" class="filter-chip" data-cat="gita">Bhagavad-gita (18 Ch)</button>
+          <button type="button" class="filter-chip" data-cat="bhagavatam">Srimad-Bhagavatam</button>
+          <button type="button" class="filter-chip" data-cat="cc">Caitanya-caritamrta</button>
+          <button type="button" class="filter-chip" data-cat="books">All Srila Prabhupada Books</button>
+          <button type="button" class="filter-chip" data-cat="classes">ISKCON Lectures</button>
+        </div>
+      </div>
+
+      <div id="books-grid" class="cards-grid-3">
+        <!-- Populated dynamically by app.js -->
+      </div>
+
+      <!-- Full 5. Sravanam Archives (Bhagavatam Cantos, Jagat Sakshi YouTube, Prabhupada Books Catalog) -->
+      <div class="mm-archive-wrapper" style="margin-top:2rem;">
+        <div class="subtab-bar" role="tablist" aria-label="Sravanam Notebook Archives">
+          <button type="button" class="subtab-btn sr-subtab" data-sr-tab="radheshyam-das" onclick="switchSravanamTab('radheshyam-das', this);"><i class="fa-solid fa-graduation-cap text-amber"></i> H.G. Radheshyam Das Vani</button>
+          <button type="button" class="subtab-btn sr-subtab" data-sr-tab="gita-daily" onclick="switchSravanamTab('gita-daily', this);"><i class="fa-solid fa-sun text-amber"></i> GitaDaily Reflections</button>
+          <button type="button" class="subtab-btn sr-subtab" data-sr-tab="spiritual-scientist" onclick="switchSravanamTab('spiritual-scientist', this);"><i class="fa-solid fa-brain text-amber"></i> The Spiritual Scientist</button>
+          <button type="button" class="subtab-btn sr-subtab active" data-sr-tab="tamil-cantos" onclick="switchSravanamTab('tamil-cantos', this);"><i class="fa-solid fa-book-bible"></i> Bhagavatam Cantos &amp; Classes (6)</button>
+          <button type="button" class="subtab-btn sr-subtab" data-sr-tab="jagat-sakshi" onclick="switchSravanamTab('jagat-sakshi', this);"><i class="fa-brands fa-youtube"></i> Jagat Sakshi Das Videos (85)</button>
+          <button type="button" class="subtab-btn sr-subtab" data-sr-tab="prabhupada-nectar" onclick="switchSravanamTab('prabhupada-nectar', this);"><svg class="tilak-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2.2C6.9 5.5 7 9.6 8.3 12.8c.5 1.1 1.4 1.6 2.5 1.7V4.2c-1-.7-2-1.4-3-2zm8.4 0c-1 .6-2 1.3-3 2v10.3c1.1-.1 2-.6 2.5-1.7 1.3-3.2 1.4-7.3.5-10.6zM12 14.3c-1.8 1.5-2.6 3.7-1.6 6.2.4 1 1.1 1.8 1.6 2.3.5-.5 1.2-1.3 1.6-2.3 1-2.5.2-4.7-1.6-6.2z"/></svg> Prabhupada Nectar &amp; Lectures</button>
+          <button type="button" class="subtab-btn sr-subtab" data-sr-tab="books-index" onclick="switchSravanamTab('books-index', this);"><i class="fa-solid fa-book"></i> All 104 .one Book Chapters</button>
+          <button type="button" class="subtab-btn sr-subtab" data-sr-tab="gita-108" onclick="switchSravanamTab('gita-108', this);"><i class="fa-solid fa-headphones"></i> 108 Gita Slokas (Offline)</button>
+          <button type="button" class="subtab-btn sr-subtab" data-sr-tab="iskcon-faq" onclick="switchSravanamTab('iskcon-faq', this);"><i class="fa-solid fa-circle-question"></i> ISKCON FAQs (42) &amp; Essays</button>
+          <button type="button" class="subtab-btn sr-subtab" data-sr-tab="audio-library" onclick="switchSravanamTab('audio-library', this);"><i class="fa-solid fa-podcast"></i> Courses, Books &amp; Stories (500+)</button>
+        </div>
+        <div id="sr-panel-radheshyam-das" class="sr-panel card-panel hidden"></div>
+        <div id="sr-panel-gita-daily" class="sr-panel card-panel hidden"></div>
+        <div id="sr-panel-spiritual-scientist" class="sr-panel card-panel hidden"></div>
+        <div id="sr-panel-tamil-cantos" class="sr-panel card-panel"></div>
+        <div id="sr-panel-jagat-sakshi" class="sr-panel card-panel hidden">
+          <div class="search-input-wrap" style="margin-bottom:1rem;">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="js-video-search" placeholder="Filter 85 YouTube talks by Sri Jagat Sakshi Das (e.g., Gita, Vrindavan, Divya Darshan, Prahlada)...">
+          </div>
+          <div id="js-videos-grid" class="bhajan-links-grid"></div>
+        </div>
+        <div id="sr-panel-prabhupada-nectar" class="sr-panel card-panel hidden"></div>
+        <div id="sr-panel-books-index" class="sr-panel card-panel hidden"></div>
+        <div id="sr-panel-gita-108" class="sr-panel card-panel hidden"></div>
+        <div id="sr-panel-iskcon-faq" class="sr-panel card-panel hidden"></div>
+        <div id="sr-panel-audio-library" class="sr-panel card-panel hidden"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 6: 6. KIRTANAM - BHAJANS & ARATIS                 -->
+  <!-- ========================================================= -->
+  <section class="section section-alt" id="kirtanam">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge"><img src="icons/hare-krishna-kirtan-icon.png" alt="Hare Krishna Kirtan" class="inline-mini-icon"> 6. Kirtanam</span>
+        <h2 class="section-title">Kirtanam: Vaishnava Aratis, Siksastaka &amp; Bhajans</h2>
+        <p class="section-description">
+          Sacred prayers and kirtans from <code>KRSNA SMARANA DASA.one</code> and <code>ITG.one</code> (ISKCON Bhajan audio links).
+        </p>
+      </div>
+
+      <nav class="section-subpages-bar" aria-label="6. Kirtanam Subpages">
+        <button type="button" class="subpage-jump-chip subpage-home-chip" onclick="navigateToSection('home');"><img src="icons/iskcon-chennai-icon.png" alt="Home" class="inline-mini-icon"> Home</button>
+        <span class="subpage-bar-label"><img src="icons/hare-krishna-kirtan-icon.png" alt="Hare Krishna Kirtan" class="inline-mini-icon"> Subpages:</span>
+        <button type="button" class="subpage-jump-chip active" onclick="scrollToSubpage('kirtanam-songs-list', this);">Daily Arati &amp; Acharya Songs (40+)</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('itg-bhajan-links', this);">ITG Audio &amp; Lyric Links</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('kirtanam-update-player', this);">Mayapur Kirtan Mela &amp; Bhajan Mala (560+)</button>
+      </nav>
+
+      <div class="two-col-grid">
+        <div class="card-panel">
+          <h3><i class="fa-solid fa-drum text-amber"></i> Daily Temple Arati &amp; Acharya Songs</h3>
+          <div id="kirtanam-songs-list" class="accordion-stack">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+
+        <div class="card-panel">
+          <h3><i class="fa-solid fa-headphones text-amber"></i> ISKCON Bhajan Audio Links (ITG.one)</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0.9rem;">Direct cloud audio &amp; lyric links archived in <code>6. Kirtanam\ITG.one</code>:</p>
+          <div id="itg-bhajan-links" class="bhajan-links-grid">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Mayapur Kirtan Mela, Nava Yogendra Swami Bhajan Mala, Krishna Kirtans & Agnidev Prabhu Player -->
+      <div id="kirtanam-update-player" class="card-panel" style="margin-top:1.5rem;"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 7: 7. ISKCON & COMPLETE LINKED HUB                -->
+  <!-- ========================================================= -->
+  <section class="section" id="iskcon">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge"><img src="icons/iskcon-vrindavan-icon.png" alt="ISKCON Vrindavan" class="inline-mini-icon"> 7. ISKCON</span>
+        <h2 class="section-title">ISKCON: International Society for Krishna Consciousness</h2>
+        <p class="section-description">
+          Founder-Acharya: His Divine Grace A.C. Bhaktivedanta Swami Srila Prabhupada &bull; SRILA PRABHUPADA &amp; His Disciples. Complete hub linking all ISKCON features, 7 Purposes, Regulative Principles, Global Temples, Sacred Darshan &amp; Mobile Apps.
+        </p>
+      </div>
+
+      <nav class="section-subpages-bar" aria-label="7. ISKCON Subpages">
+        <button type="button" class="subpage-jump-chip subpage-home-chip" onclick="navigateToSection('home');"><img src="icons/iskcon-chennai-icon.png" alt="Home" class="inline-mini-icon"> Home</button>
+        <span class="subpage-bar-label"><img src="icons/iskcon-vrindavan-icon.png" alt="ISKCON Vrindavan" class="inline-mini-icon"> Subpages:</span>
+        <button type="button" class="subpage-jump-chip active" onclick="scrollToSubpage('iskcon-krsna-feed-panel', this);">Krsna Daily Feed &amp; Seva</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('iskcon-overview-panel', this);">7 Purposes &amp; Principles</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('iskcon-linked-features-panel', this);">Linked ISKCON Features</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('iskcon-global-portals-panel', this);">Global Temples &amp; Portals</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('darshan-gallery-grid', this);">Deity Darshan Gallery (11)</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('iskcon-live-media-panel', this);">Live Radio, TV &amp; Stores</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('iskcon-update-galleries-panel', this);">Galleries, 90 Stickers &amp; Altar Art</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('iskcon-update-apps-panel', this);">98 Sacred Apps Library</button>
+        <button type="button" class="subpage-jump-chip" onclick="scrollToSubpage('iskcon-cards', this);">ISKCON Archive &amp; APK</button>
+      </nav>
+
+      <!-- Krsna Daily Spiritual Feed & Celebration Sankalpa (com.krsna_5.17) -->
+      <div id="iskcon-krsna-feed-panel" class="card-panel" style="margin-bottom:1.5rem;"></div>
+
+      <!-- ISKCON Overview: 7 Purposes, 4 Regulative Principles, Morning Program -->
+      <div id="iskcon-overview-panel" class="cards-grid-3" style="margin-bottom:1.5rem;">
+        <!-- Populated dynamically by app.js -->
+      </div>
+
+      <!-- All Linked App Features & Options Related to ISKCON -->
+      <div id="iskcon-linked-features-panel" class="card-panel" style="margin-bottom:1.5rem;">
+        <div class="card-panel-head">
+          <h3><i class="fa-solid fa-diagram-project text-amber"></i> All Linked ISKCON Features &amp; Options in This App</h3>
+          <span class="pill-tag">1-Tap Access</span>
+        </div>
+        <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:1rem;">
+          Every ISKCON devotional practice, calendar, scripture, deity worship guide, kirtan, and app setting linked directly from one central ISKCON hub:
+        </p>
+        <div id="iskcon-linked-features-grid" class="cards-grid-3">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+
+      <!-- Global ISKCON Temples, Dhamas & Official Portals -->
+      <div id="iskcon-global-portals-panel" class="card-panel" style="margin-bottom:1.5rem;">
+        <div class="card-panel-head">
+          <h3><i class="fa-solid fa-gopuram text-amber"></i> Global ISKCON Temples, Dhamas &amp; Official Portals</h3>
+          <span class="pill-tag">Worldwide ISKCON</span>
+        </div>
+        <div id="iskcon-global-portals-grid" class="bhajan-links-grid" style="margin-top:0.75rem;">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+
+      <!-- Deity Darshan Gallery (11) -->
+      <div class="card-panel" style="margin-bottom:1.5rem;">
+        <div class="card-panel-head">
+          <h3><i class="fa-solid fa-images text-amber"></i> Sacred ISKCON Deity Darshan Gallery (11)</h3>
+          <span class="pill-tag">Tap to Enlarge</span>
+        </div>
+        <div id="darshan-gallery-grid" class="darshan-grid" style="margin-top:0.85rem;">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+
+      <div class="cards-grid-3" style="margin-top:1.5rem;" id="iskcon-cards">
+        <!-- Populated dynamically from archive + Share/Install -->
+      </div>
+
+      <div class="card-panel" style="margin-top:1.5rem;">
+        <h4><i class="fa-solid fa-compass text-amber"></i> Complete ISKCON Archive Links &amp; Resources (<code>JAI SUBADRA.one</code> &amp; <code>JAI JEGANNATH.one</code>)</h4>
+        <div id="iskcon-links-grid" class="bhajan-links-grid" style="margin-top:0.8rem;"></div>
+      </div>
+
+      <!-- Live Temple Radio, Hare Krsna TV & 18 Krishna Devotional Stores -->
+      <div id="iskcon-live-media-panel" class="card-panel" style="margin-top:1.5rem;"></div>
+
+      <!-- Curated Sacred Quotes, Wallpapers, 90 WebP Stickers & 15 Altar Art Backgrounds -->
+      <div id="iskcon-update-galleries-panel" class="card-panel" style="margin-top:1.5rem;"></div>
+
+      <!-- Complete 98-App update/ Sacred Library Catalog -->
+      <div id="iskcon-update-apps-panel" class="card-panel" style="margin-top:1.5rem;"></div>
+    </div>
+  </section>
+
+  <!-- Devotional Suite Cross-Links (3 Microsoft Store Apps by Veerabagu) -->
+  <section class="devotional-suite-strip" id="devotional-suite" aria-label="More Devotional Apps by Veerabagu">
+    <div class="container">
+      <div class="devotional-suite-card">
+        <div class="devotional-suite-head">
+          <span class="devotional-suite-badge"><i class="fa-brands fa-microsoft"></i> Devotional Suite</span>
+          <h3>More Devotional Windows Apps by Veerabagu</h3>
+          <p>Pair this portal with our sacred desktop companions on the Microsoft Store.</p>
+        </div>
+        <div class="devotional-suite-grid">
+          <a class="devotional-suite-item is-current" href="https://apps.microsoft.com/detail/9NLRDNL90NLL" target="_blank" rel="noopener noreferrer">
+            <img src="icons/icon-96.png" alt="SRI CHAITANYA MAHAPRABHU" width="44" height="44">
+            <div class="devotional-suite-info">
+              <strong>SRI CHAITANYA MAHAPRABHU</strong>
+              <span>108-Bead Japa, Ekadasi &amp; Bhakti Portal</span>
+            </div>
+            <span class="devotional-suite-pill">This App</span>
+          </a>
+          <a class="devotional-suite-item" href="https://apps.microsoft.com/detail/9N10TJ4LLWB3" target="_blank" rel="noopener noreferrer">
+            <div class="devotional-suite-icon" style="background:linear-gradient(135deg,#ec4899,#be185d);"><i class="fa-solid fa-arrow-pointer"></i></div>
+            <div class="devotional-suite-info">
+              <strong>Sri Radha Krishna Cursors</strong>
+              <span>Sacred animated Windows mouse cursors</span>
+            </div>
+            <span class="devotional-suite-pill is-link">Get <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+          <a class="devotional-suite-item" href="https://apps.microsoft.com/detail/9NX04B3KVMBT" target="_blank" rel="noopener noreferrer">
+            <div class="devotional-suite-icon" style="background:linear-gradient(135deg,#f59e0b,#b45309);"><i class="fa-solid fa-desktop"></i></div>
+            <div class="devotional-suite-info">
+              <strong>SRI RADHAMADHAVA Screensaver</strong>
+              <span>Devotional darshan screensaver for Windows</span>
+            </div>
+            <span class="devotional-suite-pill is-link">Store <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong id="footer-brand-title">SRI CHAITANYA MAHAPRABHU &bull; Gaudiya Vaishnava Bhakti Yoga</strong><br>
+        <small>SRI CHAITANYA MAHAPRABHU &bull; Sacred Vaishnava Yoga &bull; Hare Krishna Hare Krishna Krishna Krishna Hare Hare &bull; Hare Rama Hare Rama Rama Rama Hare Hare</small>
+      </div>
+      <div class="footer-actions">
+        <button type="button" class="btn btn-outline btn-sm" onclick="openAppCustomizeModal();"><i class="fa-solid fa-sliders"></i> App Icon &amp; Name</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="shareOnWhatsApp();"><i class="fa-brands fa-whatsapp"></i> WhatsApp Share</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="if(typeof handlePwaInstallClick==='function'){handlePwaInstallClick(event);}"><i class="fa-solid fa-cloud-arrow-down"></i> Install App</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- SWIGGY-STYLE SLIDE-OVER QUICK NAVIGATION DRAWER           -->
+  <!-- ========================================================= -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="quick-nav-drawer" id="quick-nav-drawer" aria-label="Quick Navigation Hub">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <img src="icons/icon-96.png" id="drawer-brand-icon" alt="Sri Chaitanya" width="38" height="38" style="border-radius:10px;">
+        <div class="drawer-brand-text">
+          <div class="drawer-title" id="drawer-brand-title">SRI CHAITANYA MAHAPRABHU</div>
+          <div class="drawer-sub">7 Sacred Linked Pillars</div>
+        </div>
+      </div>
+      <button type="button" class="drawer-close-btn" id="drawer-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="drawer-section-heading">QUICK ACTIONS</div>
+      <div class="drawer-action-cards">
+        <a class="drawer-action-card" href="https://apps.microsoft.com/detail/9N10TJ4LLWB3" target="_blank" rel="noopener noreferrer" style="border-color:#fbcfe8;background:#fdf2f8;text-decoration:none;">
+          <i class="fa-solid fa-arrow-pointer" style="color:#be185d;"></i>
+          <div><strong>Sri Radha Krishna Cursors</strong><p>Open on Microsoft Store (9N10TJ4LLWB3)</p></div>
+        </a>
+        <a class="drawer-action-card" href="https://apps.microsoft.com/detail/9NX04B3KVMBT" target="_blank" rel="noopener noreferrer" style="border-color:#fde68a;background:#fffbeb;text-decoration:none;">
+          <i class="fa-solid fa-desktop" style="color:#b45309;"></i>
+          <div><strong>SRI RADHAMADHAVA Screensaver</strong><p>Open on Microsoft Store (9NX04B3KVMBT)</p></div>
+        </a>
+        <button type="button" class="drawer-action-card" onclick="closeDrawer(); openAppCustomizeModal();" style="border-color:#fde68a;background:#fffbeb;">
+          <i class="fa-solid fa-sliders" style="color:#d97706;"></i>
+          <div><strong>Customize App Icon &amp; Name</strong><p>Choose sacred icon &amp; preferred app title</p></div>
+        </button>
+        <button type="button" class="drawer-action-card" onclick="closeDrawer(); openLanguageDialog();" style="border-color:#99f6e4;background:#f0fdfa;">
+          <i class="fa-solid fa-language" style="color:#0f766e;"></i>
+          <div><strong>Interface Language</strong><p>300+ Languages &amp; By Region Picker</p></div>
+        </button>
+        <button type="button" class="drawer-action-card install-card" onclick="if(typeof handlePwaInstallClick==='function'){handlePwaInstallClick(event);} closeDrawer();">
+          <i class="fa-solid fa-cloud-arrow-down" style="color:#d97706;"></i>
+          <div><strong>Install as App (Chrome)</strong><p>Add to Home Screen &amp; Offline Mode</p></div>
+        </button>
+        <button type="button" class="drawer-action-card" onclick="shareOnWhatsApp(); closeDrawer();" style="border-color:#86efac;background:#f0fdf4;">
+          <i class="fa-brands fa-whatsapp" style="color:#16a34a;"></i>
+          <div><strong>Share on WhatsApp</strong><p>Sends link with picture preview</p></div>
+        </button>
+      </div>
+
+      <div class="drawer-section-heading">SACRED PILLARS (1 &ndash; 7)</div>
+      <ul class="drawer-menu-list">
+        <li><a href="#home" class="drawer-link" data-section="home"><div class="drawer-icon-box badge-home"><img src="icons/iskcon-chennai-icon.png" alt="ISKCON Chennai Temple" class="tab-custom-img-icon"></div><div><span class="drawer-link-title">Home</span><span class="drawer-link-sub">ISKCON Chennai, Japa Player &amp; 8 Flip Tiles</span></div></a></li>
+        <li><a href="#maha-mantra" class="drawer-link" data-section="maha-mantra"><div class="drawer-icon-box badge-mantra badge-mantra-wide"><img src="icons/chanting-beads-icon.png" alt="Chanting Beads" class="tab-custom-img-icon"></div><div><span class="drawer-link-title">1. HARE KRISHNA MAHA MANTRA</span><span class="drawer-link-sub">Chanting Beads, Srila Prabhupada &amp; 84+ Pages</span></div></a></li>
+        <li><a href="#ekadasi" class="drawer-link" data-section="ekadasi"><div class="drawer-icon-box badge-ekadasi"><i class="fa-solid fa-moon"></i></div><div><span class="drawer-link-title">2. Ekadasi</span><span class="drawer-link-sub">27 Vrata Guides, Panchanga &amp; Food Rules</span></div></a></li>
+        <li><a href="#tulasi-arati" class="drawer-link" data-section="tulasi-arati"><div class="drawer-icon-box badge-tulasi"><img src="icons/tulasi-exact-icon.png" alt="Tulasi" class="tab-custom-img-icon"></div><div><span class="drawer-link-title">3. Tulasi Arati</span><span class="drawer-link-sub">Tulasi Maharani Darshan, Pranam &amp; 12-Part Tilak</span></div></a></li>
+        <li><a href="#vigraha-puja" class="drawer-link" data-section="vigraha-puja"><div class="drawer-icon-box badge-vigraha"><img src="icons/radha-krishna-icon.png" alt="Sri Radha Krishna" class="tab-custom-img-icon"></div><div><span class="drawer-link-title">4. Vigraha Puja</span><span class="drawer-link-sub">Sri Radha Krishna, Naivedyam &amp; Damodara Puja</span></div></a></li>
+        <li><a href="#sravanam" class="drawer-link" data-section="sravanam"><div class="drawer-icon-box badge-sravanam"><img src="icons/bhagavad-gita-icon.png" alt="Bhagavad-gita As It Is" class="tab-custom-img-icon"></div><div><span class="drawer-link-title">5. Sravanam</span><span class="drawer-link-sub">Bhagavad-gita As It Is, Books &amp; Lectures</span></div></a></li>
+        <li><a href="#kirtanam" class="drawer-link" data-section="kirtanam"><div class="drawer-icon-box badge-kirtanam"><img src="icons/hare-krishna-kirtan-icon.png" alt="Hare Krishna Kirtan" class="tab-custom-img-icon"></div><div><span class="drawer-link-title">6. Kirtanam</span><span class="drawer-link-sub">Hare Krishna Kirtan, Aratis &amp; ITG Audio</span></div></a></li>
+        <li><a href="#iskcon" class="drawer-link" data-section="iskcon"><div class="drawer-icon-box badge-iskcon"><img src="icons/iskcon-vrindavan-icon.png" alt="ISKCON Vrindavan" class="tab-custom-img-icon"></div><div><span class="drawer-link-title">7. ISKCON</span><span class="drawer-link-sub">ISKCON Vrindavan, 7 Purposes, Darshan &amp; APK</span></div></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- ========================================================= -->
+  <!-- PWA FLOATING INSTALL BANNER, REOPEN PILL & CHROME MODAL   -->
+  <!-- ========================================================= -->
+  <aside id="pwa-install-banner" class="hidden" aria-label="Install App Prompt">
+    <div class="banner-top-accent"></div>
+    <div class="banner-header">
+      <div class="banner-icon-wrap">
+        <img src="icons/icon-96.png" id="pwa-banner-app-icon" alt="Sri Chaitanya App Icon" class="banner-app-icon" width="52" height="52">
+        <span class="banner-verified-badge" title="Installable Chrome Web App"><i class="fa-solid fa-circle-check"></i></span>
+      </div>
+      <div class="banner-title-area">
+        <div class="banner-title-row">
+          <h3 class="banner-title" id="pwa-banner-title">Install SRI CHAITANYA MAHAPRABHU</h3>
+          <span class="banner-pwa-pill">Chrome App</span>
+        </div>
+        <p class="banner-sub">Install on Chrome Desktop or Android phone for 1-tap full-screen launch and offline Japa &amp; Ekadasi access.</p>
+      </div>
+      <button type="button" class="banner-close-btn" id="banner-close-btn" onclick="if(typeof dismissPwaBanner==='function'){dismissPwaBanner(true);}" aria-label="Dismiss banner">&times;</button>
+    </div>
+    <div class="banner-perks">
+      <span class="perk-pill"><i class="fa-solid fa-bolt"></i> Instant Launch</span>
+      <span class="perk-pill"><i class="fa-solid fa-wifi"></i> Works Offline</span>
+      <span class="perk-pill"><svg class="tilak-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2.2C6.9 5.5 7 9.6 8.3 12.8c.5 1.1 1.4 1.6 2.5 1.7V4.2c-1-.7-2-1.4-3-2zm8.4 0c-1 .6-2 1.3-3 2v10.3c1.1-.1 2-.6 2.5-1.7 1.3-3.2 1.4-7.3.5-10.6zM12 14.3c-1.8 1.5-2.6 3.7-1.6 6.2.4 1 1.1 1.8 1.6 2.3.5-.5 1.2-1.3 1.6-2.3 1-2.5.2-4.7-1.6-6.2z"/></svg> Ad-Free Devotion</span>
+    </div>
+    <div class="banner-actions">
+      <button type="button" class="btn btn-gold banner-primary-btn" id="banner-install-btn" onclick="if(typeof handlePwaInstallClick==='function'){handlePwaInstallClick(event);}">
+        <i class="fa-solid fa-cloud-arrow-down"></i> Install as App
+      </button>
+      <button type="button" class="btn btn-outline banner-guide-btn" id="banner-guide-btn" onclick="if(typeof openBrowserInstallGuide==='function'){openBrowserInstallGuide();}">
+        <i class="fa-solid fa-circle-question"></i> How to Install
+      </button>
+      <button type="button" class="banner-later-btn" onclick="if(typeof dismissPwaBanner==='function'){dismissPwaBanner(false);}">Later</button>
+    </div>
+  </aside>
+
+  <button type="button" id="pwa-reopen-pill" class="pwa-reopen-pill hidden" onclick="if(typeof showPwaBanner==='function'){showPwaBanner();}" aria-label="Open App Install Prompt">
+    <i class="fa-solid fa-cloud-arrow-down"></i>
+    <span>Install App</span>
+  </button>
+
+  <!-- Multi-Browser Chrome / iOS / Android Install Modal (from template) -->
+  <div id="pwa-chrome-install-modal" class="ios-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="chrome-install-title">
+    <div class="ios-modal-card chrome-install-card">
+      <div class="bottom-sheet-handle-pill" aria-hidden="true"></div>
+      <button type="button" class="chrome-install-close-btn" id="chrome-install-close-btn" onclick="if(typeof closeChromeInstallModal==='function'){closeChromeInstallModal();}" aria-label="Close dialog">&times;</button>
+
+      <div class="chrome-dots-pointer-hint" id="pwa-pointer-hint">
+        <span class="pointer-icon" id="pwa-pointer-icon"><i class="fa-solid fa-arrow-up"></i></span>
+        <span class="pointer-text" id="pwa-pointer-text">Look at the <strong>top-right (&#8942;)</strong> or <strong>Address Bar (&oplus;)</strong> of Chrome</span>
+      </div>
+
+      <div class="ios-app-header">
+        <img src="icons/icon-180.png" id="chrome-install-app-icon" alt="Sri Chaitanya App" class="ios-app-icon" width="68" height="68">
+        <h3 class="ios-modal-title" id="chrome-install-title">Install as App in Chrome</h3>
+        <p class="text-muted" style="font-size:0.88rem;margin:0;line-height:1.45;">
+          Choose your browser below to add <strong id="chrome-install-app-name">Sri Chaitanya Mahaprabhu</strong> directly to your home screen or desktop:
+        </p>
+      </div>
+
+      <div class="pwa-guide-tabs" role="tablist">
+        <button type="button" class="pwa-guide-tab active" id="pwa-tab-chrome" onclick="switchInstallGuideTab('chrome')"><i class="fa-brands fa-chrome"></i> Chrome (Mobile/PC)</button>
+        <button type="button" class="pwa-guide-tab" id="pwa-tab-safari" onclick="switchInstallGuideTab('safari')"><i class="fa-brands fa-apple"></i> iOS Safari</button>
+        <button type="button" class="pwa-guide-tab" id="pwa-tab-other" onclick="switchInstallGuideTab('other')"><i class="fa-brands fa-android"></i> Android APK</button>
+      </div>
+
+      <button type="button" class="btn btn-gold btn-block hidden" id="chrome-install-direct-btn" style="width:100%;justify-content:center;min-height:46px;font-weight:800;margin-bottom:1rem;border-radius:12px;">
+        <i class="fa-solid fa-cloud-arrow-down"></i> Install Directly Now (1-Tap)
+      </button>
+
+      <div class="pwa-guide-panel" id="panel-chrome">
+        <div class="ios-steps">
+          <div class="ios-step-item"><div class="step-num">1</div><div class="step-desc">In <strong>Chrome Desktop</strong>, click the <strong>Install icon (&oplus;)</strong> on the right side of the URL address bar. On <strong>Android Chrome</strong>, tap the <strong>Three-Dots Menu (&#8942;)</strong> at the top-right.</div></div>
+          <div class="ios-step-item"><div class="step-num">2</div><div class="step-desc">Select <strong>&ldquo;Install app&rdquo;</strong> or <strong>&ldquo;Add to Home screen&rdquo;</strong>.</div></div>
+          <div class="ios-step-item"><div class="step-num">3</div><div class="step-desc">Tap <strong>&ldquo;Install&rdquo;</strong>. The app opens standalone without browser bars and works offline!</div></div>
+        </div>
+      </div>
+
+      <div class="pwa-guide-panel hidden" id="panel-safari">
+        <div class="ios-steps">
+          <div class="ios-step-item"><div class="step-num">1</div><div class="step-desc">Tap the <strong>Share</strong> button at the bottom toolbar of Safari.</div></div>
+          <div class="ios-step-item"><div class="step-num">2</div><div class="step-desc">Scroll down and tap <strong>&ldquo;Add to Home Screen&rdquo;</strong>.</div></div>
+          <div class="ios-step-item"><div class="step-num">3</div><div class="step-desc">Tap <strong>&ldquo;Add&rdquo;</strong> in the top-right corner.</div></div>
+        </div>
+      </div>
+
+      <div class="pwa-guide-panel hidden" id="panel-other">
+        <div class="ios-steps">
+          <div class="ios-step-item"><div class="step-num">1</div><div class="step-desc">Download <strong>Sri_Chaitanya_Mahaprabhu.apk</strong> included in this yoga release.</div></div>
+          <div class="ios-step-item"><div class="step-num">2</div><div class="step-desc">Open the APK on your Android phone and allow installing from your file manager if prompted.</div></div>
+          <div class="ios-step-item"><div class="step-num">3</div><div class="step-desc">Launch <strong>SRI CHAITANYA MAHAPRABHU</strong> from your app drawer &mdash; 100% offline capable!</div></div>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block" id="chrome-install-got-it-btn" onclick="if(typeof closeChromeInstallModal==='function'){closeChromeInstallModal();}" style="width:100%;justify-content:center;min-height:44px;font-weight:700;border-radius:12px;">
+        <i class="fa-solid fa-check"></i> Got It
+      </button>
+    </div>
+  </div>
+
+  <!-- Darshan Lightbox Modal -->
+  <div id="darshan-lightbox" class="modal-backdrop hidden" onclick="closeLightbox();" role="dialog" aria-modal="true">
+    <div class="lightbox-card" onclick="event.stopPropagation();">
+      <button type="button" class="lightbox-close" onclick="closeLightbox();" aria-label="Close Darshan">&times;</button>
+      <img id="lightbox-img" src="" alt="Sacred Darshan">
+      <div class="lightbox-caption">
+        <h4 id="lightbox-title"></h4>
+        <p id="lightbox-sub"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Article Reader Modal (Transcend E-Book Reader Toolbar: Theme, Font Size, Bookmarks & Notes) -->
+  <div id="article-reader-modal" class="modal-backdrop hidden" onclick="closeArticleModal();" role="dialog" aria-modal="true" aria-labelledby="reader-modal-title">
+    <div class="ios-modal-card" id="reader-modal-card" style="max-width:760px;" onclick="event.stopPropagation();">
+      <button type="button" class="chrome-install-close-btn" onclick="closeArticleModal();" aria-label="Close article">&times;</button>
+      <span id="reader-modal-badge" class="ekadasi-month">1. HARE KRISHNA MAHA MANTRA</span>
+      <h3 id="reader-modal-title" style="font-family:var(--font-heading);margin:0.5rem 0 0.25rem 0;padding-right:2rem;"></h3>
+      <p id="reader-modal-source" style="font-size:0.78rem;color:var(--text-dim);margin-bottom:0.55rem;"></p>
+      <div class="reader-toolbar" id="reader-toolbar">
+        <div class="reader-tb-group">
+          <button type="button" class="btn btn-outline btn-sm" onclick="setReaderTheme('default');" title="Default Theme">Auto</button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="setReaderTheme('sepia');" title="Warm Sepia Paper" style="background:#fef3c7;color:#451a03;">Sepia</button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="setReaderTheme('night');" title="Night Reading Mode" style="background:#0f172a;color:#e2e8f0;">Night</button>
+        </div>
+        <div class="reader-tb-group">
+          <button type="button" class="btn btn-outline btn-sm" onclick="stepReaderFontSize(-1);" title="Smaller Text">A-</button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="stepReaderFontSize(1);" title="Larger Text">A+</button>
+          <button type="button" class="btn btn-outline btn-sm" id="reader-bookmark-btn" onclick="toggleCurrentReaderBookmark();"><i class="fa-regular fa-bookmark"></i> Bookmark</button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="toggleReaderNoteBox();"><i class="fa-solid fa-highlighter"></i> Study Note</button>
+        </div>
+      </div>
+      <div id="reader-note-drawer" class="reader-note-drawer hidden"></div>
+      <div id="reader-modal-body" style="white-space:pre-line;font-size:0.94rem;line-height:1.7;color:var(--text-main);max-height:52vh;overflow-y:auto;padding-right:0.35rem;"></div>
+      <div id="reader-modal-actions" style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:0.9rem;"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Book & Comic Page Flipper Modal (Formidable Foe & Magic Chant) -->
+  <div id="book-viewer-modal" class="modal-backdrop hidden" onclick="closeBookViewer();" role="dialog" aria-modal="true" aria-labelledby="book-viewer-title">
+    <div class="book-viewer-card" onclick="event.stopPropagation();">
+      <button type="button" class="lightbox-close" onclick="closeBookViewer();" aria-label="Close Book Reader">&times;</button>
+      <div class="book-viewer-header">
+        <span id="book-viewer-badge" class="ekadasi-month">1. HARE KRISHNA MAHA MANTRA</span>
+        <h3 id="book-viewer-title"></h3>
+        <p id="book-viewer-sub"></p>
+      </div>
+      <div class="book-viewer-stage">
+        <img id="book-viewer-img" src="" alt="Book page">
+      </div>
+      <div class="book-viewer-controls">
+        <button type="button" class="btn btn-outline btn-sm" id="book-prev-btn" onclick="flipBookPage(-1);"><i class="fa-solid fa-chevron-left"></i> Prev</button>
+        <span id="book-viewer-counter" style="font-weight:800;font-size:0.9rem;color:#fef08a;">Spread 1 of 24</span>
+        <button type="button" class="btn btn-primary btn-sm" id="book-next-btn" onclick="flipBookPage(1);">Next <i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Colorful 3D Nav Subpage Popover Menu -->
+  <div id="nav-subpage-popover" class="nav-subpage-popover hidden" role="menu" aria-label="Section Subpages"></div>
+
+  <!-- ========================================================= -->
+  <!-- FULL-SCREEN EKADASI VRAT KATHA & ISKCON PRASADAM VIEW     -->
+  <!-- ========================================================= -->
+  <div id="ekadasi-fullscreen-view" class="ekadasi-fs-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="ekadasi-fs-title">
+    <header class="ekadasi-fs-header">
+      <div class="ekadasi-fs-header-inner">
+        <button type="button" class="btn-3d-back" id="ekadasi-fs-back-btn" onclick="closeEkadasiFullscreen();" aria-label="Back to Ekadasi list">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span data-i18n="Back">Back</span>
+        </button>
+
+        <div class="ekadasi-fs-title-wrap">
+          <span id="ekadasi-fs-badge" class="ekadasi-fs-badge">2.EKADASI</span>
+          <h2 id="ekadasi-fs-title">Ekadasi Vrat Katha</h2>
+          <p id="ekadasi-fs-source"></p>
+        </div>
+
+        <div class="ekadasi-fs-right-actions">
+          <button type="button" class="btn-3d-share" id="ekadasi-fs-share-btn" onclick="shareCurrentEkadasiFs();" title="Share via WhatsApp, Telegram, Facebook, X, Email &amp; More">
+            <i class="fa-solid fa-share-nodes"></i>
+            <span data-i18n="Share">Share</span>
+          </button>
+          <button type="button" class="btn-3d-lang" id="ekadasi-fs-lang-btn" onclick="openLanguageDialog('ekadasi');" title="Choose Language">
+            <i class="fa-solid fa-language"></i>
+            <span id="ekadasi-fs-lang-label">Language</span>
+          </button>
+          <button type="button" class="btn-3d-close" id="ekadasi-fs-close-btn" onclick="closeEkadasiFullscreen();" aria-label="Close Full Vrat Katha">
+            <i class="fa-solid fa-xmark"></i>
+            <span data-i18n="Close">Close</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick In-Screen Language & Section Tabs -->
+      <div class="ekadasi-fs-toolbar">
+        <div class="ekadasi-fs-nav-pills" role="tablist">
+          <button type="button" class="ekadasi-fs-tab active" data-fs-tab="katha" onclick="switchEkadasiFsTab('katha', this);"><i class="fa-solid fa-book-open"></i> <span data-i18n="Full Vrat Katha">Full Vrat Katha</span></button>
+          <button type="button" class="ekadasi-fs-tab" data-fs-tab="prasadam" onclick="switchEkadasiFsTab('prasadam', this);"><i class="fa-solid fa-utensils"></i> <span data-i18n="ISKCON Ekadasi Prasadam">ISKCON Ekadasi Prasadam &amp; Recipes</span></button>
+          <button type="button" class="ekadasi-fs-tab" data-fs-tab="rules" onclick="switchEkadasiFsTab('rules', this);"><i class="fa-solid fa-leaf"></i> <span data-i18n="Allowed & Restricted Foods">Allowed &amp; Restricted Foods</span></button>
+          <button type="button" class="ekadasi-fs-tab" data-fs-tab="parana" onclick="switchEkadasiFsTab('parana', this);"><i class="fa-solid fa-clock"></i> <span data-i18n="Fasting, Parana & Science">Fasting, Parana &amp; Science</span></button>
+        </div>
+        <div class="ekadasi-fs-lang-pills" aria-label="Vrat Katha Language Option">
+          <span class="ekadasi-lang-tag"><i class="fa-solid fa-globe"></i> <span data-i18n="Language">Language</span>:</span>
+          <button type="button" class="ekadasi-lang-chip active" data-ek-lang="en" onclick="setEkadasiContentLang('en', this);">English</button>
+          <button type="button" class="ekadasi-lang-chip" data-ek-lang="both" onclick="setEkadasiContentLang('both', this);">Eng + தமிழ்</button>
+          <button type="button" class="ekadasi-lang-chip" data-ek-lang="ta" onclick="setEkadasiContentLang('ta', this);">தமிழ்</button>
+          <button type="button" class="ekadasi-lang-chip" data-ek-lang="all" onclick="openLanguageDialog('ekadasi');"><i class="fa-solid fa-earth-asia"></i> All Languages</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="ekadasi-fs-body" id="ekadasi-fs-body">
+      <!-- Populated dynamically by app.js -->
+    </main>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- UNIVERSAL OUTLOOK EXACT INTERFACE LANGUAGE FULL-SCREEN UI -->
+  <!-- ========================================================= -->
+  <div id="interface-language-screen" class="uo-lang-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="uo-lang-title">
+    <div class="uo-lang-surface">
+      <!-- Header with Back Arrow, Translate Badge & Title -->
+      <div class="uo-lang-header">
+        <button type="button" class="uo-lang-back-btn" onclick="closeLanguageDialog();" aria-label="Back">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <div class="uo-lang-icon-badge" aria-hidden="true">
+          <i class="fa-solid fa-language"></i>
+        </div>
+        <div class="uo-lang-title-col">
+          <h2 id="uo-lang-title" data-i18n="Interface Language">Interface Language</h2>
+          <p id="uo-lang-subtitle">316+ languages available</p>
+        </div>
+        <button type="button" class="uo-lang-close-icon-btn" onclick="closeLanguageDialog();" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Hint Banner -->
+      <div class="uo-lang-hint-banner">
+        <i class="fa-solid fa-circle-info"></i>
+        <span id="uo-lang-hint-text">Tap any language below to apply it across the app, or select "System Language" to follow your browser/device language automatically.</span>
+      </div>
+
+      <!-- Search Field -->
+      <div class="uo-lang-search-wrap">
+        <i class="fa-solid fa-magnifying-glass uo-lang-search-icon"></i>
+        <input type="text" id="uo-lang-search" class="uo-lang-search-input" placeholder="Search language, country, state..." autocomplete="off" spellcheck="false">
+        <button type="button" id="uo-lang-search-clear" class="uo-lang-search-clear hidden" aria-label="Clear">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- View Mode FilterChips: All Languages vs By Region -->
+      <div class="uo-lang-tabs">
+        <button type="button" class="uo-filter-chip active" id="uo-tab-all" onclick="setLanguageViewMode('ALL');">
+          <i class="fa-solid fa-globe"></i>
+          <span id="uo-tab-all-label">All Languages</span>
+        </button>
+        <button type="button" class="uo-filter-chip" id="uo-tab-region" onclick="setLanguageViewMode('BY_REGION');">
+          <i class="fa-solid fa-earth-americas"></i>
+          <span id="uo-tab-region-label">By Region</span>
+        </button>
+      </div>
+
+      <!-- Scrollable List Container -->
+      <div class="uo-lang-list-box" id="uo-lang-list-box">
+        <!-- Populated dynamically by app.js -->
+      </div>
+
+      <!-- Bottom Done Bar -->
+      <div class="uo-lang-footer">
+        <button type="button" class="uo-done-btn" onclick="closeLanguageDialog();">
+          <span id="uo-done-btn-text">Done</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- FIRST-OPEN LOCATION PICKER & GPS AUTO-CAPTURE MODAL       -->
+  <!-- ========================================================= -->
+  <div id="vr-location-setup-modal" class="modal-backdrop hidden" onclick="closeVrLocationSetupModal(true);" role="dialog" aria-modal="true" aria-labelledby="vr-loc-modal-title">
+    <div class="ios-modal-card vr-setup-modal-card" onclick="event.stopPropagation();">
+      <button type="button" class="chrome-install-close-btn" onclick="closeVrLocationSetupModal(true);" aria-label="Close Location Setup">&times;</button>
+      <div class="share-sheet-head">
+        <span class="ekadasi-month"><i class="fa-solid fa-location-dot"></i> Vaisnava Reminder Location Setup</span>
+        <h3 id="vr-loc-modal-title">Choose Your City for Exact Ekadasi, Parana &amp; Sunrise</h3>
+        <p class="share-sheet-preview">Ekadasi fasting, Parana break-fast windows, and Arunodaya times depend on your exact longitude, latitude &amp; timezone. Capture automatically via GPS or choose from all 4,044 cities.</p>
+      </div>
+
+      <div class="vr-gps-box">
+        <button type="button" class="btn btn-primary" id="vr-modal-gps-btn" onclick="autoDetectVrLocation('modal');">
+          <i class="fa-solid fa-location-crosshairs"></i> Capture My Location Automatically (GPS)
+        </button>
+        <p id="vr-gps-status-text" class="vr-gps-status">Active: Mayapur (IN) &bull; UTC+5.5</p>
+      </div>
+
+      <div class="vr-quick-cities-wrap">
+        <span class="vr-quick-label">Quick Picks:</span>
+        <div class="vr-quick-chips" id="vr-quick-city-chips"></div>
+      </div>
+
+      <div class="search-input-wrap" style="margin-top:0.75rem;">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="vr-modal-city-search" placeholder="Search 4,044 cities (e.g., Mayapur, Vrindavan, Chennai, Tirupati, London, New York)..." oninput="renderVrModalCityResults(this.value);">
+      </div>
+
+      <div id="vr-modal-city-results" class="vr-city-results" style="margin-top:0.65rem;max-height:210px;"></div>
+
+      <div class="vr-modal-footer-actions">
+        <button type="button" class="btn btn-outline btn-sm" onclick="closeVrLocationSetupModal(true);">Keep Default / Close</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="confirmVrLocationSetup();"><i class="fa-solid fa-check"></i> Confirm Location</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- VAISNAVA REMINDER STARTUP ALERT & DETAILS MODAL           -->
+  <!-- ========================================================= -->
+  <div id="vr-startup-alert-modal" class="modal-backdrop hidden" onclick="closeVrStartupAlertModal();" role="dialog" aria-modal="true" aria-labelledby="vr-alert-modal-title">
+    <div class="ios-modal-card vr-setup-modal-card" onclick="event.stopPropagation();">
+      <button type="button" class="chrome-install-close-btn" onclick="closeVrStartupAlertModal();" aria-label="Close Alert">&times;</button>
+      <div class="share-sheet-head">
+        <span class="ekadasi-month"><i class="fa-solid fa-bell"></i> Vaisnava Reminder Alert</span>
+        <h3 id="vr-alert-modal-title">Today's Ekadasi, Parana &amp; Vaishnava Alerts</h3>
+        <p id="vr-alert-modal-sub" class="share-sheet-preview"></p>
+      </div>
+      <div id="vr-startup-alert-list" class="vr-alerts-stack" style="max-height:320px;overflow-y:auto;"></div>
+      <div class="vr-modal-footer-actions" style="margin-top:0.9rem;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="dismissVrAlertForToday();">Mute Today</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="closeVrStartupAlertModal();shareVrToday();"><i class="fa-solid fa-share-nodes"></i> Share</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="closeVrStartupAlertModal();">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- VAISNAVA REMINDER MULTI-FORMAT EXPORT MODAL               -->
+  <!-- ========================================================= -->
+  <div id="vr-export-modal" class="modal-backdrop hidden" onclick="closeVrExportModal();" role="dialog" aria-modal="true" aria-labelledby="vr-export-title">
+    <div class="ios-modal-card vr-setup-modal-card" onclick="event.stopPropagation();">
+      <button type="button" class="chrome-install-close-btn" onclick="closeVrExportModal();" aria-label="Close Export">&times;</button>
+      <div class="share-sheet-head">
+        <span class="ekadasi-month"><i class="fa-solid fa-file-export"></i> Export Options</span>
+        <h3 id="vr-export-title">Export Vaisnava Calendar, Events &amp; To-Do</h3>
+        <p class="share-sheet-preview">Configure authentic Vaisnava Reminder export filters and download in TXT, HTML, CSV, or iCalendar (.ICS) for Google/Apple Calendar.</p>
+      </div>
+
+      <div class="vr-opts-toggles" style="margin-bottom:0.85rem;">
+        <label class="check-step"><input type="checkbox" id="vr-exp-only-events"> <span>Days only with events</span></label>
+        <label class="check-step"><input type="checkbox" id="vr-exp-no-panchang"> <span>Without panchang</span></label>
+        <label class="check-step"><input type="checkbox" id="vr-exp-no-riseset"> <span>Without rise &amp; set</span></label>
+        <label class="check-step"><input type="checkbox" id="vr-exp-no-custom"> <span>Without custom events</span></label>
+        <label class="check-step"><input type="checkbox" id="vr-exp-reverse"> <span>Reverse order</span></label>
+        <div class="vr-form-row-2" style="margin-top:0.35rem;">
+          <label style="font-size:0.78rem;font-weight:700;">Scope
+            <select id="vr-exp-scope" style="width:100%;padding:0.4rem;border-radius:8px;border:1px solid var(--border-card);background:var(--bg-card);color:var(--text-main);">
+              <option value="month">Selected Month</option>
+              <option value="year">Full 1 Year (365 Days)</option>
+              <option value="todo">All To-Do Records</option>
+              <option value="diary">All Diary Entries</option>
+            </select>
+          </label>
+          <label style="font-size:0.78rem;font-weight:700;">Special Filter
+            <select id="vr-exp-todo-filter" style="width:100%;padding:0.4rem;border-radius:8px;border:1px solid var(--border-card);background:var(--bg-card);color:var(--text-main);">
+              <option value="all">Include all records</option>
+              <option value="urgent">Only urgent (To-Do)</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="vr-export-btn-grid">
+        <button type="button" class="btn btn-primary btn-sm" onclick="runVrExport('txt');"><i class="fa-solid fa-file-lines"></i> Export .TXT</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="runVrExport('html');"><i class="fa-solid fa-file-code"></i> Export .HTML</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="runVrExport('csv');"><i class="fa-solid fa-file-csv"></i> Export .CSV</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="runVrExport('ics');"><i class="fa-solid fa-calendar-plus"></i> Export .ICS (Calendar)</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="window.print();"><i class="fa-solid fa-print"></i> Print View</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- UNIVERSAL ALL-SOCIAL SHARE SHEET MODAL (EKADASI & ALL)    -->
+  <!-- ========================================================= -->
+  <div id="ekadasi-share-modal" class="modal-backdrop hidden" onclick="closeEkadasiShareSheet();" role="dialog" aria-modal="true" aria-labelledby="share-sheet-title">
+    <div class="ios-modal-card share-sheet-card" onclick="event.stopPropagation();">
+      <button type="button" class="chrome-install-close-btn" onclick="closeEkadasiShareSheet();" aria-label="Close Share Sheet">&times;</button>
+      <div class="share-sheet-head">
+        <span class="ekadasi-month"><i class="fa-solid fa-share-nodes"></i> Share Everywhere</span>
+        <h3 id="share-sheet-title">Share Ekadasi Vrat Katha &amp; Prasadam</h3>
+        <p id="share-sheet-preview" class="share-sheet-preview"></p>
+      </div>
+      <div id="share-sheet-grid" class="share-sheet-grid">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- CUSTOMIZE APP ICON & APP NAME PREFERENCE MODAL            -->
+  <!-- ========================================================= -->
+  <div id="app-customize-modal" class="modal-backdrop hidden" onclick="closeAppCustomizeModal();" role="dialog" aria-modal="true" aria-labelledby="app-customize-title">
+    <div class="ios-modal-card vr-setup-modal-card app-customize-modal-card" onclick="event.stopPropagation();">
+      <button type="button" class="chrome-install-close-btn" onclick="closeAppCustomizeModal();" aria-label="Close App Customization">&times;</button>
+      <div class="share-sheet-head">
+        <span class="ekadasi-month"><i class="fa-solid fa-sliders"></i> Personalize Your Devotional App</span>
+        <h3 id="app-customize-title">Change App Icon &amp; App Name</h3>
+        <p class="share-sheet-preview">Set your preferred App Name and App Icon. Updates the header, browser tab, favicon, and Chrome/PWA install manifest immediately.</p>
+      </div>
+
+      <!-- Live Preview Banner -->
+      <div class="app-customize-preview" id="app-customize-preview">
+        <img src="icons/icon-192.png" id="custom-preview-icon" alt="App Icon Preview">
+        <div class="app-customize-preview-text">
+          <strong id="custom-preview-name">SRI CHAITANYA MAHAPRABHU</strong>
+          <small id="custom-preview-sub">Bhakti Yoga</small>
+        </div>
+        <span class="pill-tag">Live Preview</span>
+      </div>
+
+      <!-- App Name Preference -->
+      <div class="app-customize-field">
+        <label for="custom-app-name-input" class="app-customize-label"><i class="fa-solid fa-signature text-amber"></i> Preferred App Name</label>
+        <input type="text" id="custom-app-name-input" class="app-customize-input" maxlength="60" placeholder="Enter your preferred App Name (e.g., SRI CHAITANYA MAHAPRABHU)">
+        <div class="app-name-presets" id="app-name-presets">
+          <button type="button" class="filter-chip" onclick="pickPresetAppName('SRI CHAITANYA MAHAPRABHU');">SRI CHAITANYA MAHAPRABHU</button>
+          <button type="button" class="filter-chip" onclick="pickPresetAppName('HARE KRISHNA');">HARE KRISHNA</button>
+          <button type="button" class="filter-chip" onclick="pickPresetAppName('SRI RADHA KRISHNA');">SRI RADHA KRISHNA</button>
+          <button type="button" class="filter-chip" onclick="pickPresetAppName('ISKCON CHENNAI');">ISKCON CHENNAI</button>
+          <button type="button" class="filter-chip" onclick="pickPresetAppName('SRILA PRABHUPADA BHAKTI');">SRILA PRABHUPADA BHAKTI</button>
+          <button type="button" class="filter-chip" onclick="pickPresetAppName('GAURA NITAI');">GAURA NITAI</button>
+        </div>
+      </div>
+
+      <div class="app-customize-field">
+        <label for="custom-app-sub-input" class="app-customize-label"><i class="fa-solid fa-tag text-amber"></i> App Subtitle (Optional)</label>
+        <input type="text" id="custom-app-sub-input" class="app-customize-input" maxlength="40" placeholder="Bhakti Yoga">
+      </div>
+
+      <!-- App Icon Picker Grid -->
+      <div class="app-customize-field">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.45rem;">
+          <label class="app-customize-label" style="margin:0;"><i class="fa-solid fa-icons text-amber"></i> Choose Sacred App Icon</label>
+          <label class="btn btn-outline btn-sm" style="cursor:pointer;margin:0;">
+            <i class="fa-solid fa-upload"></i> Upload Own Photo
+            <input type="file" id="custom-app-icon-file" accept="image/*" style="display:none;" onchange="handleCustomAppIconUpload(this);">
+          </label>
+        </div>
+        <div class="app-icon-picker-grid" id="app-icon-picker-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+
+      <div class="vr-modal-footer-actions" style="justify-content:space-between;">
+        <button type="button" class="btn btn-outline btn-sm text-danger" onclick="resetCustomAppIdentity();"><i class="fa-solid fa-rotate-left"></i> Reset Default</button>
+        <div style="display:flex;gap:0.5rem;">
+          <button type="button" class="btn btn-outline btn-sm" onclick="closeAppCustomizeModal();">Cancel</button>
+          <button type="button" class="btn btn-primary btn-sm" onclick="saveCustomAppIdentity();"><i class="fa-solid fa-check"></i> Save &amp; Apply</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="maha-mantra-data.js?v=20261207i"></script>
+  <script src="notebook-archive-data.js?v=20261207i"></script>
+  <script src="languages-data.js?v=20261207i"></script>
+  <script src="translations-data.js?v=20261207n"></script>
+  <script src="vaisnava-reminder-data.js?v=20261207i"></script>
+  <script src="update-library-data.js?v=20261207p"></script>
+  <script src="update-texts-data.js?v=20261207p"></script>
+  <script src="app.js?v=20261225b"></script>
+  <script src="pwa.js?v=20261207i"></script>
+</body>
+</html>

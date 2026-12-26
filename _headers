@@ -1,0 +1,79 @@
+# ==========================================================
+# Cloudflare Pages Custom HTTP Headers Configuration
+# ==========================================================
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Access-Control-Allow-Origin: *
+
+# HTML pages - Never Cache Stale (Instant WhatsApp / Social OG scraper freshness)
+/
+  Cache-Control: public, max-age=0, must-revalidate
+  Access-Control-Allow-Origin: *
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+  Access-Control-Allow-Origin: *
+
+# WhatsApp / Social Open Graph Picture Previews
+/og-preview.jpg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+  Content-Type: image/jpeg
+  Access-Control-Allow-Origin: *
+
+/og-preview-square.jpg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+  Content-Type: image/jpeg
+  Access-Control-Allow-Origin: *
+
+/og-preview.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+  Content-Type: image/png
+  Access-Control-Allow-Origin: *
+
+/og-preview-square.png
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+  Content-Type: image/png
+  Access-Control-Allow-Origin: *
+
+# Service Worker & Manifests - Revalidate immediately
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+  Content-Type: application/javascript; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/manifest.webmanifest
+  Cache-Control: public, max-age=0, must-revalidate
+  Content-Type: application/manifest+json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
+  Content-Type: application/manifest+json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+# Static Assets
+/icons/*
+  Cache-Control: public, max-age=2592000, immutable
+  Access-Control-Allow-Origin: *
+
+/images/*
+  Cache-Control: public, max-age=2592000, immutable
+  Access-Control-Allow-Origin: *
+
+/apk-parts/*
+  Cache-Control: public, max-age=0, must-revalidate
+  Access-Control-Allow-Origin: *
+
+/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+  Content-Type: text/css; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate
+  Content-Type: application/javascript; charset=utf-8
+  Access-Control-Allow-Origin: *

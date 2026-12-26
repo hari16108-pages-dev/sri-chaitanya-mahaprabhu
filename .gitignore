@@ -1,0 +1,13 @@
+# Large binary artifacts & raw archives (exceed GitHub 100 MB limit or redundant)
+Sri_Chaitanya_Mahaprabhu.apk
+Sri_Chaitanya_Mahaprabhu.apk.idsig
+cloudflare-deployment.zip
+microsoft-store/pwabuilder-1.0.1/*.zip
+microsoft-store/web/
+
+# Raw source collections & OS metadata
+update/
+android-app/
+*.onetoc2
+Thumbs.db
+.DS_Store

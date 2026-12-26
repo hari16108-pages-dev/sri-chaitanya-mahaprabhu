@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json.schemastore.org/web-manifest-combined.json",
+  "id": "sri-chaitanya-mahaprabhu-bhakti",
+  "name": "SRI CHAITANYA MAHAPRABHU",
+  "short_name": "SRI CHAITANYA MAHAPRABHU",
+  "description": "Gaudiya Vaishnava Bhakti Portal: 108-Bead HARE KRISHNA MAHA MANTRA Japa Counter, 27 Ekadasi Guides, Tulasi Arati, Vigraha Puja, Srila Prabhupada Books & Kirtanam.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#fffdf8",
+  "theme_color": "#d97706",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "lifestyle",
+    "education",
+    "books"
+  ],
+  "icons": [
+    { "src": "icons/icon-72.png", "sizes": "72x72", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-96.png", "sizes": "96x96", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-128.png", "sizes": "128x128", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-144.png", "sizes": "144x144", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-152.png", "sizes": "152x152", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-384.png", "sizes": "384x384", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "108-Bead Japa Counter",
+      "short_name": "Japa",
+      "description": "Chant HARE KRISHNA MAHA MANTRA",
+      "url": "./index.html#maha-mantra",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "27 Ekadasi Guides",
+      "short_name": "Ekadasi",
+      "description": "Browse Ekadasi vratas & fasting rules",
+      "url": "./index.html#ekadasi",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Tulasi & Vigraha Puja",
+      "short_name": "Puja",
+      "description": "Daily Arati & Naivedyam Mantras",
+      "url": "./index.html#tulasi-arati",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Kirtanam & Bhajans",
+      "short_name": "Kirtanam",
+      "description": "Sing Aratis & Tamil Gita Bhajans",
+      "url": "./index.html#kirtanam",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "og-preview.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "SRI CHAITANYA MAHAPRABHU — Sankirtana, Japa Counter & Bhakti Portal"
+    },
+    {
+      "src": "og-preview-square.png",
+      "sizes": "600x600",
+      "type": "image/png",
+      "label": "SRI CHAITANYA MAHAPRABHU — 108-Bead Japa Counter & Daily Aratis"
+    }
+  ],
+  "prefer_related_applications": false
+}
