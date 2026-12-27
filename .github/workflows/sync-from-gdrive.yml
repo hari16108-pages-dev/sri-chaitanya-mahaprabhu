@@ -1,0 +1,64 @@
+name: Sync from Google Drive to GitHub (Auto-Deploy Cloudflare)
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Runs automatically every 6 hours (adjust as needed)
+    - cron: '0 */6 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-gdrive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check required secrets
+        env:
+          GDRIVE_SA: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+        run: |
+          if [ -z "$GDRIVE_SA" ] || [ -z "$GDRIVE_FOLDER_ID" ]; then
+            echo "::error::Missing required secrets: GDRIVE_SERVICE_ACCOUNT_JSON and/or GDRIVE_FOLDER_ID. See GDRIVE_CLOUD_SYNC_SETUP.md."
+            exit 1
+          fi
+
+      - name: Install rclone
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+
+      - name: Sync cloudflare-deployment from Google Drive
+        env:
+          GDRIVE_SA: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+        run: |
+          printf '%s' "$GDRIVE_SA" > /tmp/gdrive-sa.json
+          rclone sync ":drive:" "./cloudflare-deployment" \
+            --drive-service-account-file=/tmp/gdrive-sa.json \
+            --drive-root-folder-id="$GDRIVE_FOLDER_ID" \
+            --drive-scope=drive.readonly \
+            --exclude "*.onetoc2" \
+            --exclude "Thumbs.db" \
+            --exclude ".DS_Store" \
+            --exclude "Sri_Chaitanya_Mahaprabhu.apk" \
+            --fast-list \
+            --checksum \
+            --transfers 8 \
+            --stats-one-line \
+            -v
+          rm -f /tmp/gdrive-sa.json
+
+      - name: Commit and push changes to main (triggers Cloudflare Pages deploy)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cloudflare-deployment/
+          if git diff --cached --quiet; then
+            echo "No changes found in Google Drive."
+          else
+            git commit -m "Auto-sync cloudflare-deployment from Google Drive"
+            git push origin main
+          fi
